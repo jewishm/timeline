@@ -1,15 +1,15 @@
 {
   "year": 2026,
   "stats": {
-    "release_groups": 932,
-    "dated_release_groups": 928,
+    "release_groups": 945,
+    "dated_release_groups": 941,
     "year_only_release_groups": 4,
-    "artists": 472,
-    "months_with_releases": 11,
+    "artists": 475,
+    "months_with_releases": 12,
     "types": {
-      "Album": 249,
+      "Album": 251,
       "EP": 81,
-      "Single": 602
+      "Single": 613
     }
   },
   "months": [
@@ -965,11 +965,11 @@
     },
     {
       "month": 11,
-      "release_groups": 73,
+      "release_groups": 84,
       "types": {
-        "Album": 17,
+        "Album": 18,
         "EP": 7,
-        "Single": 49
+        "Single": 59
       },
       "featured": [
         {
@@ -1060,9 +1060,55 @@
     },
     {
       "month": 12,
-      "release_groups": 0,
-      "types": {},
-      "featured": []
+      "release_groups": 2,
+      "types": {
+        "Album": 1,
+        "Single": 1
+      },
+      "featured": [
+        {
+          "release_group_mbid": "dc4fed8d-2749-4c9e-9952-c5aec2e8b09c",
+          "title": "MACABI",
+          "artist_credit": "Rogers Park",
+          "primary_type": "Single",
+          "day": 1,
+          "cover_art": {
+            "release_mbid": "3bc15413-edfd-4da8-b9b3-f9d044a17296",
+            "image_id": 46862074643,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/3bc15413-edfd-4da8-b9b3-f9d044a17296/46862074643",
+            "thumbnails": {
+              "250": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp",
+              "500": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp",
+              "1200": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp"
+            },
+            "cached": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp"
+          }
+        },
+        {
+          "release_group_mbid": "d27d0349-cd82-4503-8d8c-ee565f951d16",
+          "title": "ליפול ולקום",
+          "artist_credit": "שיר דוד גדסי",
+          "primary_type": "Album",
+          "day": 1,
+          "cover_art": {
+            "release_mbid": "ff4092d7-f89e-4673-b062-a80772bcf53b",
+            "image_id": 46860351119,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/ff4092d7-f89e-4673-b062-a80772bcf53b/46860351119",
+            "thumbnails": {
+              "250": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp",
+              "500": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp",
+              "1200": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
+            },
+            "cached": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
+          }
+        }
+      ]
     }
   ],
   "top_artists": [
@@ -1077,6 +1123,11 @@
       "release_groups": 13
     },
     {
+      "mbid": "8e377b57-caaa-4b39-afe0-173921433143",
+      "name": "Chaim C",
+      "release_groups": 13
+    },
+    {
       "mbid": "b5792b6a-1561-4499-a9d3-82fa7f40b33f",
       "name": "Yaakov Shwekey",
       "release_groups": 13
@@ -1084,11 +1135,6 @@
     {
       "mbid": "21586967-e0f5-458d-94f8-bd228452b049",
       "name": "Avraham Fried",
-      "release_groups": 12
-    },
-    {
-      "mbid": "8e377b57-caaa-4b39-afe0-173921433143",
-      "name": "Chaim C",
       "release_groups": 12
     },
     {
@@ -1117,6 +1163,11 @@
       "release_groups": 8
     },
     {
+      "mbid": "0b19b285-dbbc-4022-b375-c0d17b857b6a",
+      "name": "Kalmey Schwartz",
+      "release_groups": 8
+    },
+    {
       "mbid": "cee26d85-9456-45b6-a3dd-b61b9747588f",
       "name": "Shia Scharf",
       "release_groups": 8
@@ -1134,11 +1185,6 @@
     {
       "mbid": "b38b05f4-ac5a-42ef-99f7-57a2b9620bfb",
       "name": "Chesky Schwartz",
-      "release_groups": 7
-    },
-    {
-      "mbid": "25b98ef2-5c42-4f19-9412-6bc0be1d3378",
-      "name": "Freilach Band",
       "release_groups": 7
     }
   ],
