@@ -2,26 +2,241 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 2,
-    "with_cover_art": 2,
-    "with_action_links": 2,
+    "release_groups": 6,
+    "with_cover_art": 5,
+    "with_action_links": 6,
     "future_releases": 0,
     "types": {
-      "Album": 1,
-      "Single": 1
+      "Album": 3,
+      "Single": 3
     },
     "services": {
-      "spotify": 2,
-      "apple_music": 2,
-      "deezer": 2,
-      "tidal": 2,
-      "qobuz": 2,
+      "spotify": 5,
+      "apple_music": 5,
+      "deezer": 5,
+      "tidal": 5,
+      "qobuz": 5,
       "youtube_music": 1,
       "soundcloud": 1,
-      "other": 1
+      "other": 1,
+      "24six": 1
     }
   },
   "releases": [
+    {
+      "release_group_mbid": "0c08e682-8672-40f7-8613-6dfffab23b35",
+      "title": "A Little Bit of Light",
+      "artist_credit": "Eli Levin",
+      "credited_artists": [
+        {
+          "mbid": "c5f276c1-4157-459d-b3d2-60208bd5d9c3",
+          "name": "Eli Levin",
+          "position": 0,
+          "credit_name": "Eli Levin",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "c5f276c1-4157-459d-b3d2-60208bd5d9c3",
+          "name": "Eli Levin"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-12-01",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "release_count": 1,
+      "release_mbids": [
+        "69e652d8-106f-4976-b9e3-37cfb4f87e8b"
+      ],
+      "cover_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+      "cover_art": {
+        "release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+        "image_id": 46869146529,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/69e652d8-106f-4976-b9e3-37cfb4f87e8b/46869146529",
+        "thumbnails": {
+          "250": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp",
+          "500": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp",
+          "1200": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
+        },
+        "cached": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/0c08e682-8672-40f7-8613-6dfffab23b35",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://music.apple.com/us/album/6841869983"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://music.apple.com/us/album/6841869983"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://open.spotify.com/album/4FXTI4CLqH4CdaWOB8hcN5"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://tidal.com/album/584200006"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://www.deezer.com/album/1160500541"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://www.qobuz.com/us-en/album/a-little-bit-of-light-eli-levin/mwd7xgkc4yazf"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://www.qobuz.com/us-en/album/a-little-bit-of-light-eli-levin/mwd7xgkc4yazf"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/4FXTI4CLqH4CdaWOB8hcN5"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6841869983"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1160500541"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/584200006"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/a-little-bit-of-light-eli-levin/mwd7xgkc4yazf"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://open.spotify.com/album/4FXTI4CLqH4CdaWOB8hcN5"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://music.apple.com/us/album/6841869983"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://www.deezer.com/album/1160500541"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://tidal.com/album/584200006"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+          "url": "https://www.qobuz.com/us-en/album/a-little-bit-of-light-eli-levin/mwd7xgkc4yazf"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
     {
       "release_group_mbid": "dc4fed8d-2749-4c9e-9952-c5aec2e8b09c",
       "title": "MACABI",
@@ -535,6 +750,505 @@
           "source": "release",
           "source_release_mbid": "ff4092d7-f89e-4673-b062-a80772bcf53b",
           "url": "https://uk.7digital.com/artist/%D7%A9%D7%99%D7%A8-%D7%93%D7%95%D7%93-%D7%92%D7%93%D7%A1%D7%99/release/%D7%9C%D7%99%D7%A4%D7%95%D7%9C-%D7%95%D7%9C%D7%A7%D7%95%D7%9D-83813896"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "d3192007-56e3-4791-93ed-827b70e510d6",
+      "title": "Kol Dodi",
+      "artist_credit": "Dudi Kalish",
+      "credited_artists": [
+        {
+          "mbid": "662128ca-e462-4bd9-9cf2-e81967e8bd83",
+          "name": "Dudi Kalish",
+          "position": 0,
+          "credit_name": "Dudi Kalish",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "662128ca-e462-4bd9-9cf2-e81967e8bd83",
+          "name": "Dudi Kalish"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "release_count": 1,
+      "release_mbids": [
+        "d34b07bb-b157-4c9d-bd3f-b9becf6fef99"
+      ],
+      "cover_release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
+      "cover_art": {
+        "release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
+        "image_id": 46873020735,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/d34b07bb-b157-4c9d-bd3f-b9becf6fef99/46873020735",
+        "thumbnails": {
+          "250": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
+          "500": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
+          "1200": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
+        },
+        "cached": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/d3192007-56e3-4791-93ed-827b70e510d6",
+      "links": [
+        {
+          "site_key": "24six",
+          "site_label": "24Six",
+          "domain": "24six.app",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
+          "url": "https://24six.app/preview/music/collection/22946/kol-dodi"
+        }
+      ],
+      "preferred_links": {
+        "24six": {
+          "label": "24Six",
+          "kind": "listen",
+          "url": "https://24six.app/preview/music/collection/22946/kol-dodi"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "24six",
+          "site_label": "24Six",
+          "domain": "24six.app",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
+          "url": "https://24six.app/preview/music/collection/22946/kol-dodi"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "ee7a05da-9008-4ef3-b2e6-dbdd771f1faf",
+      "title": "Turn the World Gold",
+      "artist_credit": "Gilad Brounstein",
+      "credited_artists": [
+        {
+          "mbid": "321a7d49-8989-486e-81c5-43f210042375",
+          "name": "גילעד בראונשטיין",
+          "position": 0,
+          "credit_name": "Gilad Brounstein",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "321a7d49-8989-486e-81c5-43f210042375",
+          "name": "גילעד בראונשטיין"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "release_count": 1,
+      "release_mbids": [
+        "2969de4c-390a-44dc-aa48-c073d9610a2a"
+      ],
+      "cover_release_mbid": null,
+      "cover_art": null,
+      "musicbrainz_url": "https://musicbrainz.org/release-group/ee7a05da-9008-4ef3-b2e6-dbdd771f1faf",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://music.apple.com/us/album/6841918758"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://music.apple.com/us/album/6841918758"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://open.spotify.com/album/3vN0kgMByEiNKaCZOpK7xz"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://tidal.com/album/584239864"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://www.deezer.com/album/1160603001"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://www.qobuz.com/us-en/album/turn-the-world-gold-gilad-brounstein/tb5wc13r6ai2t"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://www.qobuz.com/us-en/album/turn-the-world-gold-gilad-brounstein/tb5wc13r6ai2t"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/3vN0kgMByEiNKaCZOpK7xz"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6841918758"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1160603001"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/584239864"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/turn-the-world-gold-gilad-brounstein/tb5wc13r6ai2t"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://open.spotify.com/album/3vN0kgMByEiNKaCZOpK7xz"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://music.apple.com/us/album/6841918758"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://www.deezer.com/album/1160603001"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://tidal.com/album/584239864"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2969de4c-390a-44dc-aa48-c073d9610a2a",
+          "url": "https://www.qobuz.com/us-en/album/turn-the-world-gold-gilad-brounstein/tb5wc13r6ai2t"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": false,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "19305a7e-dc4c-480a-a23a-3e96d6892dff",
+      "title": "Hallel",
+      "artist_credit": "Yechiel Schron",
+      "credited_artists": [
+        {
+          "mbid": "a82d1926-cd94-4382-b975-274e788b3eba",
+          "name": "Yechiel Schron",
+          "position": 0,
+          "credit_name": "Yechiel Schron",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "a82d1926-cd94-4382-b975-274e788b3eba",
+          "name": "Yechiel Schron"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-02",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "release_count": 1,
+      "release_mbids": [
+        "1d305b18-d695-4143-919a-7e0590f3ff30"
+      ],
+      "cover_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+      "cover_art": {
+        "release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+        "image_id": 46869028715,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/1d305b18-d695-4143-919a-7e0590f3ff30/46869028715",
+        "thumbnails": {
+          "250": "/covers/1d305b18-d695-4143-919a-7e0590f3ff30--46869028715.webp",
+          "500": "/covers/1d305b18-d695-4143-919a-7e0590f3ff30--46869028715.webp",
+          "1200": "/covers/1d305b18-d695-4143-919a-7e0590f3ff30--46869028715.webp"
+        },
+        "cached": "/covers/1d305b18-d695-4143-919a-7e0590f3ff30--46869028715.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/19305a7e-dc4c-480a-a23a-3e96d6892dff",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://music.apple.com/us/album/6839764348"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://music.apple.com/us/album/6839764348"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://open.spotify.com/album/3hbjmEvlz9ueVC0eck8uZ1"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://tidal.com/album/582757596"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://www.deezer.com/album/1156582561"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://www.qobuz.com/us-en/album/hallel-yechiel-schron/gq8ynd1x1103m"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://www.qobuz.com/us-en/album/hallel-yechiel-schron/gq8ynd1x1103m"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/3hbjmEvlz9ueVC0eck8uZ1"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6839764348"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1156582561"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/582757596"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/hallel-yechiel-schron/gq8ynd1x1103m"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://open.spotify.com/album/3hbjmEvlz9ueVC0eck8uZ1"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://music.apple.com/us/album/6839764348"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://www.deezer.com/album/1156582561"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://tidal.com/album/582757596"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
+          "url": "https://www.qobuz.com/us-en/album/hallel-yechiel-schron/gq8ynd1x1103m"
         }
       ],
       "references": [],

@@ -1,15 +1,15 @@
 {
   "year": 2026,
   "stats": {
-    "release_groups": 945,
-    "dated_release_groups": 941,
+    "release_groups": 953,
+    "dated_release_groups": 949,
     "year_only_release_groups": 4,
-    "artists": 475,
+    "artists": 476,
     "months_with_releases": 12,
     "types": {
-      "Album": 251,
+      "Album": 255,
       "EP": 81,
-      "Single": 613
+      "Single": 617
     }
   },
   "months": [
@@ -965,11 +965,11 @@
     },
     {
       "month": 11,
-      "release_groups": 84,
+      "release_groups": 88,
       "types": {
-        "Album": 18,
+        "Album": 20,
         "EP": 7,
-        "Single": 59
+        "Single": 61
       },
       "featured": [
         {
@@ -1060,12 +1060,33 @@
     },
     {
       "month": 12,
-      "release_groups": 2,
+      "release_groups": 6,
       "types": {
-        "Album": 1,
-        "Single": 1
+        "Album": 3,
+        "Single": 3
       },
       "featured": [
+        {
+          "release_group_mbid": "0c08e682-8672-40f7-8613-6dfffab23b35",
+          "title": "A Little Bit of Light",
+          "artist_credit": "Eli Levin",
+          "primary_type": "Single",
+          "day": 1,
+          "cover_art": {
+            "release_mbid": "69e652d8-106f-4976-b9e3-37cfb4f87e8b",
+            "image_id": 46869146529,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/69e652d8-106f-4976-b9e3-37cfb4f87e8b/46869146529",
+            "thumbnails": {
+              "250": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp",
+              "500": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp",
+              "1200": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
+            },
+            "cached": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
+          }
+        },
         {
           "release_group_mbid": "dc4fed8d-2749-4c9e-9952-c5aec2e8b09c",
           "title": "MACABI",
@@ -1106,6 +1127,27 @@
               "1200": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
             },
             "cached": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
+          }
+        },
+        {
+          "release_group_mbid": "d3192007-56e3-4791-93ed-827b70e510d6",
+          "title": "Kol Dodi",
+          "artist_credit": "Dudi Kalish",
+          "primary_type": "Album",
+          "day": 2,
+          "cover_art": {
+            "release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
+            "image_id": 46873020735,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/d34b07bb-b157-4c9d-bd3f-b9becf6fef99/46873020735",
+            "thumbnails": {
+              "250": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
+              "500": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
+              "1200": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
+            },
+            "cached": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
           }
         }
       ]
@@ -1153,6 +1195,11 @@
       "release_groups": 9
     },
     {
+      "mbid": "0b19b285-dbbc-4022-b375-c0d17b857b6a",
+      "name": "Kalmey Schwartz",
+      "release_groups": 9
+    },
+    {
       "mbid": "eac85e30-b079-4e92-bda2-4e830436f40d",
       "name": "Nuchem Weinberger",
       "release_groups": 9
@@ -1160,11 +1207,6 @@
     {
       "mbid": "cd2a8c6d-6c11-414b-89da-3bead475d86a",
       "name": "Benny Friedman",
-      "release_groups": 8
-    },
-    {
-      "mbid": "0b19b285-dbbc-4022-b375-c0d17b857b6a",
-      "name": "Kalmey Schwartz",
       "release_groups": 8
     },
     {
