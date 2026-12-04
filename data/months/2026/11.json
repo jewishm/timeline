@@ -16,7 +16,7 @@
       "deezer": 82,
       "tidal": 81,
       "apple_music": 80,
-      "qobuz": 45,
+      "qobuz": 46,
       "24six": 6,
       "youtube_music": 4,
       "amazon": 2,
@@ -6390,24 +6390,25 @@
       "year": 2026,
       "month": 11,
       "day": 12,
-      "release_count": 1,
+      "release_count": 2,
       "release_mbids": [
-        "25060473-ade2-45d3-9b3b-94eeef35910a"
+        "25060473-ade2-45d3-9b3b-94eeef35910a",
+        "3e2855fc-edf7-4d73-8199-89aa061777df"
       ],
-      "cover_release_mbid": "25060473-ade2-45d3-9b3b-94eeef35910a",
+      "cover_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
       "cover_art": {
-        "release_mbid": "25060473-ade2-45d3-9b3b-94eeef35910a",
-        "image_id": 46704843610,
+        "release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+        "image_id": 46877735246,
         "mime_type": "image/jpeg",
         "ordering": 1,
         "source": "front_art_fallback",
-        "original": "https://coverartarchive.org/release/25060473-ade2-45d3-9b3b-94eeef35910a/46704843610",
+        "original": "https://coverartarchive.org/release/3e2855fc-edf7-4d73-8199-89aa061777df/46877735246",
         "thumbnails": {
-          "250": "/covers/25060473-ade2-45d3-9b3b-94eeef35910a--46704843610.webp",
-          "500": "/covers/25060473-ade2-45d3-9b3b-94eeef35910a--46704843610.webp",
-          "1200": "/covers/25060473-ade2-45d3-9b3b-94eeef35910a--46704843610.webp"
+          "250": "/covers/3e2855fc-edf7-4d73-8199-89aa061777df--46877735246.webp",
+          "500": "/covers/3e2855fc-edf7-4d73-8199-89aa061777df--46877735246.webp",
+          "1200": "/covers/3e2855fc-edf7-4d73-8199-89aa061777df--46877735246.webp"
         },
-        "cached": "/covers/25060473-ade2-45d3-9b3b-94eeef35910a--46704843610.webp"
+        "cached": "/covers/3e2855fc-edf7-4d73-8199-89aa061777df--46877735246.webp"
       },
       "musicbrainz_url": "https://musicbrainz.org/release-group/8eee8091-1c9a-434d-a683-1055d87c4bbb",
       "links": [
@@ -6423,6 +6424,39 @@
           "url": "https://music.apple.com/us/album/6832827850"
         },
         {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://music.apple.com/us/album/6841594742"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://music.apple.com/us/album/6841594742"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://open.spotify.com/album/5Qp3FW8puG2fYiDMtNexdx"
+        },
+        {
           "site_key": "spotify",
           "site_label": "Spotify",
           "domain": "open.spotify.com",
@@ -6445,6 +6479,17 @@
           "url": "https://tidal.com/album/578302423"
         },
         {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://tidal.com/album/584052107"
+        },
+        {
           "site_key": "deezer",
           "site_label": "Deezer",
           "domain": "deezer.com",
@@ -6454,13 +6499,46 @@
           "source": "release",
           "source_release_mbid": "25060473-ade2-45d3-9b3b-94eeef35910a",
           "url": "https://www.deezer.com/album/1142946241"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://www.deezer.com/album/1160054641"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://www.qobuz.com/us-en/album/the-music-of-shabbos-the-double-album-yaakov-shwekey/aq3qn9eywas1x"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://www.qobuz.com/us-en/album/the-music-of-shabbos-the-double-album-yaakov-shwekey/aq3qn9eywas1x"
         }
       ],
       "preferred_links": {
         "spotify": {
           "label": "Spotify",
           "kind": "listen",
-          "url": "https://open.spotify.com/album/6mghFd2eYaI7ufyJooQw0l"
+          "url": "https://open.spotify.com/album/5Qp3FW8puG2fYiDMtNexdx"
         },
         "apple_music": {
           "label": "Apple Music",
@@ -6476,6 +6554,11 @@
           "label": "TIDAL",
           "kind": "listen",
           "url": "https://tidal.com/album/578302423"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/the-music-of-shabbos-the-double-album-yaakov-shwekey/aq3qn9eywas1x"
         }
       },
       "actions": [
@@ -6487,8 +6570,8 @@
           "action": true,
           "action_kind": "listen",
           "source": "release",
-          "source_release_mbid": "25060473-ade2-45d3-9b3b-94eeef35910a",
-          "url": "https://open.spotify.com/album/6mghFd2eYaI7ufyJooQw0l"
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://open.spotify.com/album/5Qp3FW8puG2fYiDMtNexdx"
         },
         {
           "site_key": "apple_music",
@@ -6522,6 +6605,17 @@
           "source": "release",
           "source_release_mbid": "25060473-ade2-45d3-9b3b-94eeef35910a",
           "url": "https://tidal.com/album/578302423"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "3e2855fc-edf7-4d73-8199-89aa061777df",
+          "url": "https://www.qobuz.com/us-en/album/the-music-of-shabbos-the-double-album-yaakov-shwekey/aq3qn9eywas1x"
         }
       ],
       "references": [],

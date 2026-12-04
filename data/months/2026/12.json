@@ -2,23 +2,23 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 6,
-    "with_cover_art": 5,
-    "with_action_links": 6,
+    "release_groups": 8,
+    "with_cover_art": 7,
+    "with_action_links": 7,
     "future_releases": 0,
     "types": {
-      "Album": 3,
+      "Album": 5,
       "Single": 3
     },
     "services": {
-      "spotify": 5,
-      "apple_music": 5,
-      "deezer": 5,
-      "tidal": 5,
-      "qobuz": 5,
-      "youtube_music": 1,
+      "spotify": 6,
+      "apple_music": 6,
+      "deezer": 6,
+      "tidal": 6,
+      "qobuz": 6,
+      "youtube_music": 2,
+      "other": 2,
       "soundcloud": 1,
-      "other": 1,
       "24six": 1
     }
   },
@@ -1249,6 +1249,341 @@
           "source": "release",
           "source_release_mbid": "1d305b18-d695-4143-919a-7e0590f3ff30",
           "url": "https://www.qobuz.com/us-en/album/hallel-yechiel-schron/gq8ynd1x1103m"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "229c72d2-e1d6-4cfd-ba11-eb4693f1476c",
+      "title": "Off The Record 4 (Regesh)",
+      "artist_credit": "Baruch Levine featuring Moshe Mendlowitz",
+      "credited_artists": [
+        {
+          "mbid": "6ddbe71d-e61b-4250-86af-85e73df1f4d4",
+          "name": "Baruch Levine",
+          "position": 0,
+          "credit_name": "Baruch Levine",
+          "join_phrase": " featuring "
+        },
+        {
+          "mbid": "d7000b02-8002-4c20-b2d4-c8aaf75778eb",
+          "name": "Moishe Mendlowitz",
+          "position": 1,
+          "credit_name": "Moshe Mendlowitz",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "6ddbe71d-e61b-4250-86af-85e73df1f4d4",
+          "name": "Baruch Levine"
+        },
+        {
+          "mbid": "d7000b02-8002-4c20-b2d4-c8aaf75778eb",
+          "name": "Moishe Mendlowitz"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-03",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "release_count": 1,
+      "release_mbids": [
+        "cb9c415a-b1ac-4678-806d-37e0ab557daf"
+      ],
+      "cover_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+      "cover_art": {
+        "release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+        "image_id": 46882161352,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/cb9c415a-b1ac-4678-806d-37e0ab557daf/46882161352",
+        "thumbnails": {
+          "250": "/covers/cb9c415a-b1ac-4678-806d-37e0ab557daf--46882161352.webp",
+          "500": "/covers/cb9c415a-b1ac-4678-806d-37e0ab557daf--46882161352.webp",
+          "1200": "/covers/cb9c415a-b1ac-4678-806d-37e0ab557daf--46882161352.webp"
+        },
+        "cached": "/covers/cb9c415a-b1ac-4678-806d-37e0ab557daf--46882161352.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/229c72d2-e1d6-4cfd-ba11-eb4693f1476c",
+      "links": [
+        {
+          "site_key": "24six",
+          "site_label": "24Six",
+          "domain": "24six.app",
+          "relationship": "discography entry",
+          "action": false,
+          "action_kind": null,
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://24six.app/preview/music/collection/22995/off-the-record-4-regesh"
+        }
+      ],
+      "preferred_links": {},
+      "actions": [],
+      "references": [
+        {
+          "site_key": "24six",
+          "site_label": "24Six",
+          "domain": "24six.app",
+          "relationship": "discography entry",
+          "action": false,
+          "action_kind": null,
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://24six.app/preview/music/collection/22995/off-the-record-4-regesh"
+        }
+      ],
+      "has_action_links": false,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "c30e4f33-dae3-43f0-9c03-09d7d852cad7",
+      "title": "הגיע הזמן לחיות",
+      "artist_credit": "עקיבא",
+      "credited_artists": [
+        {
+          "mbid": "dfe18ff7-9363-4f9d-883e-02159b2e54c5",
+          "name": "עקיבא",
+          "position": 0,
+          "credit_name": "עקיבא",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "dfe18ff7-9363-4f9d-883e-02159b2e54c5",
+          "name": "עקיבא"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-03",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "release_count": 1,
+      "release_mbids": [
+        "286a652f-287a-43dc-9f01-72effe8e4e59"
+      ],
+      "cover_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+      "cover_art": {
+        "release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+        "image_id": 46877316453,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/286a652f-287a-43dc-9f01-72effe8e4e59/46877316453",
+        "thumbnails": {
+          "250": "/covers/286a652f-287a-43dc-9f01-72effe8e4e59--46877316453.webp",
+          "500": "/covers/286a652f-287a-43dc-9f01-72effe8e4e59--46877316453.webp",
+          "1200": "/covers/286a652f-287a-43dc-9f01-72effe8e4e59--46877316453.webp"
+        },
+        "cached": "/covers/286a652f-287a-43dc-9f01-72effe8e4e59--46877316453.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/c30e4f33-dae3-43f0-9c03-09d7d852cad7",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://music.apple.com/us/album/6840929273"
+        },
+        {
+          "site_key": "youtube_music",
+          "site_label": "YouTube Music",
+          "domain": "music.youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_mKxUNVdl3iqN84faHJ_WJcvwvpHFKisxQ"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://open.spotify.com/album/7mZ41raIsQprRY9s0zQpYb"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://tidal.com/album/583513226"
+        },
+        {
+          "site_key": "other",
+          "site_label": "uk.7digital.com",
+          "domain": "uk.7digital.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://uk.7digital.com/artist/akiva/release/%D7%94%D7%92%D7%99%D7%A2-%D7%94%D7%96%D7%9E%D7%9F-%D7%9C%D7%97%D7%99%D7%95%D7%AA-84391066"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://www.deezer.com/album/1158853311"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://www.qobuz.com/us-en/album/-akiva/e4qed61xkuthr"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/7mZ41raIsQprRY9s0zQpYb"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6840929273"
+        },
+        "youtube_music": {
+          "label": "YouTube Music",
+          "kind": "listen",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_mKxUNVdl3iqN84faHJ_WJcvwvpHFKisxQ"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1158853311"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/583513226"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "buy",
+          "url": "https://www.qobuz.com/us-en/album/-akiva/e4qed61xkuthr"
+        },
+        "other": {
+          "label": "uk.7digital.com",
+          "kind": "buy",
+          "url": "https://uk.7digital.com/artist/akiva/release/%D7%94%D7%92%D7%99%D7%A2-%D7%94%D7%96%D7%9E%D7%9F-%D7%9C%D7%97%D7%99%D7%95%D7%AA-84391066"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://open.spotify.com/album/7mZ41raIsQprRY9s0zQpYb"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://music.apple.com/us/album/6840929273"
+        },
+        {
+          "site_key": "youtube_music",
+          "site_label": "YouTube Music",
+          "domain": "music.youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_mKxUNVdl3iqN84faHJ_WJcvwvpHFKisxQ"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://www.deezer.com/album/1158853311"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://tidal.com/album/583513226"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://www.qobuz.com/us-en/album/-akiva/e4qed61xkuthr"
+        },
+        {
+          "site_key": "other",
+          "site_label": "uk.7digital.com",
+          "domain": "uk.7digital.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "286a652f-287a-43dc-9f01-72effe8e4e59",
+          "url": "https://uk.7digital.com/artist/akiva/release/%D7%94%D7%92%D7%99%D7%A2-%D7%94%D7%96%D7%9E%D7%9F-%D7%9C%D7%97%D7%99%D7%95%D7%AA-84391066"
         }
       ],
       "references": [],
