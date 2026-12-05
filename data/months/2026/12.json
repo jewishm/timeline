@@ -4,22 +4,23 @@
   "stats": {
     "release_groups": 8,
     "with_cover_art": 7,
-    "with_action_links": 7,
+    "with_action_links": 8,
     "future_releases": 0,
     "types": {
       "Album": 5,
       "Single": 3
     },
     "services": {
-      "spotify": 6,
-      "apple_music": 6,
-      "deezer": 6,
-      "tidal": 6,
-      "qobuz": 6,
-      "youtube_music": 2,
+      "spotify": 7,
+      "apple_music": 7,
+      "deezer": 7,
+      "tidal": 7,
+      "qobuz": 7,
+      "youtube_music": 3,
       "other": 2,
       "soundcloud": 1,
-      "24six": 1
+      "24six": 1,
+      "amazon": 1
     }
   },
   "releases": [
@@ -1324,10 +1325,223 @@
           "source": "release",
           "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
           "url": "https://24six.app/preview/music/collection/22995/off-the-record-4-regesh"
+        },
+        {
+          "site_key": "amazon",
+          "site_label": "Amazon",
+          "domain": "music.amazon.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.amazon.com/albums/B0HTQ4Y5JM"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.apple.com/us/album/6842489437"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.apple.com/us/album/6842489437"
+        },
+        {
+          "site_key": "youtube_music",
+          "site_label": "YouTube Music",
+          "domain": "music.youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3zxTfi8LqRxQZXLnhLAXf0PFgUUWxKtE"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://open.spotify.com/album/3B7drOoWfmQGkgnshvNKv7"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://tidal.com/album/584673871"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://www.deezer.com/album/1161552951"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://www.qobuz.com/us-en/album/off-the-record-4-regesh-baruch-levine-amp-moshe-mendlowitz/acmm98hzbvkdq"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://www.qobuz.com/us-en/album/off-the-record-4-regesh-baruch-levine-amp-moshe-mendlowitz/acmm98hzbvkdq"
         }
       ],
-      "preferred_links": {},
-      "actions": [],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/3B7drOoWfmQGkgnshvNKv7"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6842489437"
+        },
+        "youtube_music": {
+          "label": "YouTube Music",
+          "kind": "listen",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3zxTfi8LqRxQZXLnhLAXf0PFgUUWxKtE"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1161552951"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/584673871"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/off-the-record-4-regesh-baruch-levine-amp-moshe-mendlowitz/acmm98hzbvkdq"
+        },
+        "amazon": {
+          "label": "Amazon",
+          "kind": "listen",
+          "url": "https://music.amazon.com/albums/B0HTQ4Y5JM"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://open.spotify.com/album/3B7drOoWfmQGkgnshvNKv7"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.apple.com/us/album/6842489437"
+        },
+        {
+          "site_key": "youtube_music",
+          "site_label": "YouTube Music",
+          "domain": "music.youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.youtube.com/playlist?list=OLAK5uy_m3zxTfi8LqRxQZXLnhLAXf0PFgUUWxKtE"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://www.deezer.com/album/1161552951"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://tidal.com/album/584673871"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://www.qobuz.com/us-en/album/off-the-record-4-regesh-baruch-levine-amp-moshe-mendlowitz/acmm98hzbvkdq"
+        },
+        {
+          "site_key": "amazon",
+          "site_label": "Amazon",
+          "domain": "music.amazon.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cb9c415a-b1ac-4678-806d-37e0ab557daf",
+          "url": "https://music.amazon.com/albums/B0HTQ4Y5JM"
+        }
+      ],
       "references": [
         {
           "site_key": "24six",
@@ -1341,7 +1555,7 @@
           "url": "https://24six.app/preview/music/collection/22995/off-the-record-4-regesh"
         }
       ],
-      "has_action_links": false,
+      "has_action_links": true,
       "has_cover_art": true,
       "is_future": false
     },
