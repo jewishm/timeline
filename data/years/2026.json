@@ -1,15 +1,15 @@
 {
   "year": 2026,
   "stats": {
-    "release_groups": 956,
-    "dated_release_groups": 952,
+    "release_groups": 963,
+    "dated_release_groups": 959,
     "year_only_release_groups": 4,
     "artists": 478,
     "months_with_releases": 12,
     "types": {
-      "Album": 257,
+      "Album": 260,
       "EP": 81,
-      "Single": 618
+      "Single": 622
     }
   },
   "months": [
@@ -1060,10 +1060,10 @@
     },
     {
       "month": 12,
-      "release_groups": 9,
+      "release_groups": 16,
       "types": {
-        "Album": 5,
-        "Single": 4
+        "Album": 8,
+        "Single": 8
       },
       "featured": [
         {
@@ -1085,6 +1085,27 @@
               "1200": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
             },
             "cached": "/covers/69e652d8-106f-4976-b9e3-37cfb4f87e8b--46869146529.webp"
+          }
+        },
+        {
+          "release_group_mbid": "fa7a4e05-0b47-42eb-b8e6-3181a24416c2",
+          "title": "Oct 20 The Gluck Wedding",
+          "artist_credit": "Leibish Posen & Shmaya Fischer",
+          "primary_type": "Album",
+          "day": 1,
+          "cover_art": {
+            "release_mbid": "b48f2cc7-2105-47e0-bb92-eb41201d1858",
+            "image_id": 46913086467,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/b48f2cc7-2105-47e0-bb92-eb41201d1858/46913086467",
+            "thumbnails": {
+              "250": "/covers/b48f2cc7-2105-47e0-bb92-eb41201d1858--46913086467.webp",
+              "500": "/covers/b48f2cc7-2105-47e0-bb92-eb41201d1858--46913086467.webp",
+              "1200": "/covers/b48f2cc7-2105-47e0-bb92-eb41201d1858--46913086467.webp"
+            },
+            "cached": "/covers/b48f2cc7-2105-47e0-bb92-eb41201d1858--46913086467.webp"
           }
         },
         {
@@ -1128,27 +1149,6 @@
             },
             "cached": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
           }
-        },
-        {
-          "release_group_mbid": "d3192007-56e3-4791-93ed-827b70e510d6",
-          "title": "Kol Dodi",
-          "artist_credit": "Dudi Kalish",
-          "primary_type": "Album",
-          "day": 2,
-          "cover_art": {
-            "release_mbid": "d34b07bb-b157-4c9d-bd3f-b9becf6fef99",
-            "image_id": 46873020735,
-            "mime_type": "image/jpeg",
-            "ordering": 1,
-            "source": "front_art_fallback",
-            "original": "https://coverartarchive.org/release/d34b07bb-b157-4c9d-bd3f-b9becf6fef99/46873020735",
-            "thumbnails": {
-              "250": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
-              "500": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp",
-              "1200": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
-            },
-            "cached": "/covers/d34b07bb-b157-4c9d-bd3f-b9becf6fef99--46873020735.webp"
-          }
         }
       ]
     }
@@ -1165,6 +1165,11 @@
       "release_groups": 14
     },
     {
+      "mbid": "21586967-e0f5-458d-94f8-bd228452b049",
+      "name": "Avraham Fried",
+      "release_groups": 13
+    },
+    {
       "mbid": "8e377b57-caaa-4b39-afe0-173921433143",
       "name": "Chaim C",
       "release_groups": 13
@@ -1173,11 +1178,6 @@
       "mbid": "b5792b6a-1561-4499-a9d3-82fa7f40b33f",
       "name": "Yaakov Shwekey",
       "release_groups": 13
-    },
-    {
-      "mbid": "21586967-e0f5-458d-94f8-bd228452b049",
-      "name": "Avraham Fried",
-      "release_groups": 12
     },
     {
       "mbid": "bd138804-441e-42c6-a528-2b9499fb621b",
@@ -1215,6 +1215,11 @@
       "release_groups": 8
     },
     {
+      "mbid": "8b2b465a-7c69-4279-bdaf-50e26fc1fe3e",
+      "name": "Yoni Z",
+      "release_groups": 8
+    },
+    {
       "mbid": "a697ac23-9d82-45db-9c19-d72babbccfc9",
       "name": "Ari Goldwag",
       "release_groups": 7
@@ -1222,11 +1227,6 @@
     {
       "mbid": "6eb6c955-90a7-4feb-a165-847b9ae257d2",
       "name": "Chaim Green",
-      "release_groups": 7
-    },
-    {
-      "mbid": "b38b05f4-ac5a-42ef-99f7-57a2b9620bfb",
-      "name": "Chesky Schwartz",
       "release_groups": 7
     }
   ],
