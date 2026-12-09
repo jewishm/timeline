@@ -2,22 +2,24 @@
   "year": 2015,
   "month": 1,
   "stats": {
-    "release_groups": 12,
-    "with_cover_art": 12,
-    "with_action_links": 12,
+    "release_groups": 13,
+    "with_cover_art": 13,
+    "with_action_links": 13,
     "future_releases": 0,
     "types": {
       "Album": 9,
-      "Single": 3
+      "Single": 4
     },
     "services": {
-      "spotify": 12,
-      "apple_music": 12,
-      "deezer": 6,
-      "tidal": 3,
+      "spotify": 13,
+      "apple_music": 13,
+      "deezer": 7,
+      "tidal": 4,
       "amazon": 3,
-      "youtube": 2,
+      "youtube": 3,
       "youtube_music": 1,
+      "qobuz": 1,
+      "other": 1,
       "soundcloud": 1
     }
   },
@@ -1337,6 +1339,374 @@
           "source": "release",
           "source_release_mbid": "56115c1d-2334-4df6-9993-169127ce56cc",
           "url": "https://music.apple.com/gb/album/997997644"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "f7cd6006-67be-47ed-aa18-c4b85348aca2",
+      "title": "פתח ליבך",
+      "artist_credit": "תלמידי מקור חיים | אברהם פריד | דוד ד׳אור | דויד ברוזה | יונתן רזאל | ישי ריבו | קובי אפללו",
+      "credited_artists": [
+        {
+          "mbid": "0fa9b2db-1483-4947-84f0-b0e3f3949f04",
+          "name": "ישיבת מקור חיים",
+          "position": 0,
+          "credit_name": "תלמידי מקור חיים",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "21586967-e0f5-458d-94f8-bd228452b049",
+          "name": "Avraham Fried",
+          "position": 1,
+          "credit_name": "אברהם פריד",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "d241fe83-6ec3-40bd-9afe-7cac6810b7c8",
+          "name": "דוד ד׳אור",
+          "position": 2,
+          "credit_name": "דוד ד׳אור",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "2077bf4d-9bf2-43ac-8c9d-d3eec73e3b30",
+          "name": "דויד ברוזה",
+          "position": 3,
+          "credit_name": "דויד ברוזה",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "c786e72f-797d-46b9-b747-887e5a0fccf8",
+          "name": "יונתן רזאל",
+          "position": 4,
+          "credit_name": "יונתן רזאל",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "4d5abad8-d57b-4c3f-b477-043214e96dc4",
+          "name": "ישי ריבו",
+          "position": 5,
+          "credit_name": "ישי ריבו",
+          "join_phrase": " | "
+        },
+        {
+          "mbid": "e758541b-3ae1-4d9b-b6e5-97f7bfc8bd1b",
+          "name": "קובי אפללו",
+          "position": 6,
+          "credit_name": "קובי אפללו",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "21586967-e0f5-458d-94f8-bd228452b049",
+          "name": "Avraham Fried"
+        },
+        {
+          "mbid": "c786e72f-797d-46b9-b747-887e5a0fccf8",
+          "name": "יונתן רזאל"
+        },
+        {
+          "mbid": "4d5abad8-d57b-4c3f-b477-043214e96dc4",
+          "name": "ישי ריבו"
+        },
+        {
+          "mbid": "0fa9b2db-1483-4947-84f0-b0e3f3949f04",
+          "name": "ישיבת מקור חיים"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2015-01-23",
+      "date_precision": "day",
+      "year": 2015,
+      "month": 1,
+      "day": 23,
+      "release_count": 3,
+      "release_mbids": [
+        "2f56f2f8-b5c4-4edc-8891-7b9bf8b0588c",
+        "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+        "eb2c58b7-b571-4967-bd04-9ea2739984b5"
+      ],
+      "cover_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+      "cover_art": {
+        "release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+        "image_id": 46922943848,
+        "mime_type": "image/png",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3/46922943848",
+        "thumbnails": {
+          "250": "/covers/6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3--46922943848.webp",
+          "500": "/covers/6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3--46922943848.webp",
+          "1200": "/covers/6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3--46922943848.webp"
+        },
+        "cached": "/covers/6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3--46922943848.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f7cd6006-67be-47ed-aa18-c4b85348aca2",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://music.apple.com/gb/album/962350789"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://music.apple.com/gb/album/962350789"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://music.apple.com/us/album/962352077"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://open.spotify.com/album/5GR0Z9sBSig6iE6tSzsxgP"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://tidal.com/album/40581548"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://tidal.com/album/40582181"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://www.deezer.com/album/9585044"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://www.deezer.com/album/9585046"
+        },
+        {
+          "site_key": "other",
+          "site_label": "linktone.co.il",
+          "domain": "linktone.co.il",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f56f2f8-b5c4-4edc-8891-7b9bf8b0588c",
+          "url": "https://www.linktone.co.il/catalog/linktone/59457091"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://www.qobuz.com/gb-en/album/-/3614590922481"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://www.qobuz.com/gb-en/album/open-your-heart-makor-chaim-yeshiva-students-david-dor/3614590922429"
+        },
+        {
+          "site_key": "youtube",
+          "site_label": "YouTube",
+          "domain": "youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://www.youtube.com/playlist?list=OLAK5uy_mLRSfoCcJaHXEcozZ8vcm3lHtDZNHQiXw"
+        },
+        {
+          "site_key": "youtube",
+          "site_label": "YouTube",
+          "domain": "youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://www.youtube.com/playlist?list=OLAK5uy_m_qgFROzn103UNH-K48gdxL50fHNV7paE"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/5GR0Z9sBSig6iE6tSzsxgP"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/gb/album/962350789"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/9585044"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/40581548"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/gb-en/album/-/3614590922481"
+        },
+        "other": {
+          "label": "linktone.co.il",
+          "kind": "listen",
+          "url": "https://www.linktone.co.il/catalog/linktone/59457091"
+        },
+        "youtube": {
+          "label": "YouTube",
+          "kind": "listen",
+          "url": "https://www.youtube.com/playlist?list=OLAK5uy_mLRSfoCcJaHXEcozZ8vcm3lHtDZNHQiXw"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://open.spotify.com/album/5GR0Z9sBSig6iE6tSzsxgP"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://music.apple.com/gb/album/962350789"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://www.deezer.com/album/9585044"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://tidal.com/album/40581548"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "eb2c58b7-b571-4967-bd04-9ea2739984b5",
+          "url": "https://www.qobuz.com/gb-en/album/-/3614590922481"
+        },
+        {
+          "site_key": "other",
+          "site_label": "linktone.co.il",
+          "domain": "linktone.co.il",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f56f2f8-b5c4-4edc-8891-7b9bf8b0588c",
+          "url": "https://www.linktone.co.il/catalog/linktone/59457091"
+        },
+        {
+          "site_key": "youtube",
+          "site_label": "YouTube",
+          "domain": "youtube.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6d9dba9d-d6a7-4057-b903-3f9e3b5c4fe3",
+          "url": "https://www.youtube.com/playlist?list=OLAK5uy_mLRSfoCcJaHXEcozZ8vcm3lHtDZNHQiXw"
         }
       ],
       "references": [],
