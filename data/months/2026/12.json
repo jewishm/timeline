@@ -2,22 +2,22 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 37,
-    "with_cover_art": 36,
-    "with_action_links": 37,
+    "release_groups": 38,
+    "with_cover_art": 37,
+    "with_action_links": 38,
     "future_releases": 0,
     "types": {
-      "Album": 17,
+      "Album": 18,
       "Single": 20
     },
     "services": {
-      "spotify": 35,
+      "spotify": 36,
+      "apple_music": 35,
       "deezer": 35,
-      "apple_music": 34,
-      "tidal": 34,
+      "tidal": 35,
       "qobuz": 27,
       "youtube_music": 6,
-      "other": 3,
+      "other": 4,
       "24six": 3,
       "amazon": 2,
       "soundcloud": 1,
@@ -7766,6 +7766,182 @@
           "source": "release",
           "source_release_mbid": "ebd775f4-5a73-417e-ba95-d62f2fecd944",
           "url": "https://24six.app/preview/music/collection/23108/90"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "f0f54dc9-4b89-4650-8732-d8941204cd94",
+      "title": "יש עוד עולם",
+      "artist_credit": "שמואל",
+      "credited_artists": [
+        {
+          "mbid": "11fdce85-bef3-4716-96a1-d8b061d4339f",
+          "name": "שמואל",
+          "position": 0,
+          "credit_name": "שמואל",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "11fdce85-bef3-4716-96a1-d8b061d4339f",
+          "name": "שמואל"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-13",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 13,
+      "release_count": 1,
+      "release_mbids": [
+        "2f163e7f-adc6-45c4-b5ca-303e0c345fa5"
+      ],
+      "cover_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+      "cover_art": {
+        "release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+        "image_id": 46960885348,
+        "mime_type": "image/png",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/2f163e7f-adc6-45c4-b5ca-303e0c345fa5/46960885348",
+        "thumbnails": {
+          "250": "/covers/2f163e7f-adc6-45c4-b5ca-303e0c345fa5--46960885348.webp",
+          "500": "/covers/2f163e7f-adc6-45c4-b5ca-303e0c345fa5--46960885348.webp",
+          "1200": "/covers/2f163e7f-adc6-45c4-b5ca-303e0c345fa5--46960885348.webp"
+        },
+        "cached": "/covers/2f163e7f-adc6-45c4-b5ca-303e0c345fa5--46960885348.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f0f54dc9-4b89-4650-8732-d8941204cd94",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://music.apple.com/il/album/6841489986"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://music.apple.com/il/album/6841489986"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://open.spotify.com/album/3eWANzrRAcUq4pHRAfaVqD"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://tidal.com/album/583524217"
+        },
+        {
+          "site_key": "other",
+          "site_label": "uk.7digital.com",
+          "domain": "uk.7digital.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://uk.7digital.com/artist/%D7%A9%D7%9E%D7%95%D7%90%D7%9C/release/%D7%99%D7%A9-%D7%A2%D7%95%D7%93-%D7%A2%D7%95%D7%9C%D7%9D-84396165"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/3eWANzrRAcUq4pHRAfaVqD"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/il/album/6841489986"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/583524217"
+        },
+        "other": {
+          "label": "uk.7digital.com",
+          "kind": "buy",
+          "url": "https://uk.7digital.com/artist/%D7%A9%D7%9E%D7%95%D7%90%D7%9C/release/%D7%99%D7%A9-%D7%A2%D7%95%D7%93-%D7%A2%D7%95%D7%9C%D7%9D-84396165"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://open.spotify.com/album/3eWANzrRAcUq4pHRAfaVqD"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://music.apple.com/il/album/6841489986"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://tidal.com/album/583524217"
+        },
+        {
+          "site_key": "other",
+          "site_label": "uk.7digital.com",
+          "domain": "uk.7digital.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2f163e7f-adc6-45c4-b5ca-303e0c345fa5",
+          "url": "https://uk.7digital.com/artist/%D7%A9%D7%9E%D7%95%D7%90%D7%9C/release/%D7%99%D7%A9-%D7%A2%D7%95%D7%93-%D7%A2%D7%95%D7%9C%D7%9D-84396165"
         }
       ],
       "references": [],
