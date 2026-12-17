@@ -1,15 +1,15 @@
 {
   "year": 2026,
   "stats": {
-    "release_groups": 1007,
-    "dated_release_groups": 1003,
+    "release_groups": 1015,
+    "dated_release_groups": 1011,
     "year_only_release_groups": 4,
-    "artists": 484,
+    "artists": 485,
     "months_with_releases": 12,
     "types": {
       "Album": 275,
-      "EP": 81,
-      "Single": 651
+      "EP": 83,
+      "Single": 657
     }
   },
   "months": [
@@ -965,11 +965,11 @@
     },
     {
       "month": 11,
-      "release_groups": 89,
+      "release_groups": 90,
       "types": {
         "Album": 20,
         "EP": 7,
-        "Single": 62
+        "Single": 63
       },
       "featured": [
         {
@@ -1060,10 +1060,11 @@
     },
     {
       "month": 12,
-      "release_groups": 58,
+      "release_groups": 65,
       "types": {
         "Album": 23,
-        "Single": 35
+        "EP": 2,
+        "Single": 40
       },
       "featured": [
         {
@@ -1109,6 +1110,27 @@
           }
         },
         {
+          "release_group_mbid": "b476d13d-f361-47ba-aa6f-8bdd3266d67d",
+          "title": "כ״א כסלו",
+          "artist_credit": "Levy Falkowitz",
+          "primary_type": "Single",
+          "day": 1,
+          "cover_art": {
+            "release_mbid": "c4854901-dd1f-44c8-9713-07a79e01a296",
+            "image_id": 46990248487,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/c4854901-dd1f-44c8-9713-07a79e01a296/46990248487",
+            "thumbnails": {
+              "250": "/covers/c4854901-dd1f-44c8-9713-07a79e01a296--46990248487.webp",
+              "500": "/covers/c4854901-dd1f-44c8-9713-07a79e01a296--46990248487.webp",
+              "1200": "/covers/c4854901-dd1f-44c8-9713-07a79e01a296--46990248487.webp"
+            },
+            "cached": "/covers/c4854901-dd1f-44c8-9713-07a79e01a296--46990248487.webp"
+          }
+        },
+        {
           "release_group_mbid": "dc4fed8d-2749-4c9e-9952-c5aec2e8b09c",
           "title": "MACABI",
           "artist_credit": "Rogers Park",
@@ -1127,27 +1149,6 @@
               "1200": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp"
             },
             "cached": "/covers/3bc15413-edfd-4da8-b9b3-f9d044a17296--46862074643.webp"
-          }
-        },
-        {
-          "release_group_mbid": "d27d0349-cd82-4503-8d8c-ee565f951d16",
-          "title": "ליפול ולקום",
-          "artist_credit": "שיר דוד גדסי",
-          "primary_type": "Album",
-          "day": 1,
-          "cover_art": {
-            "release_mbid": "ff4092d7-f89e-4673-b062-a80772bcf53b",
-            "image_id": 46860351119,
-            "mime_type": "image/jpeg",
-            "ordering": 1,
-            "source": "front_art_fallback",
-            "original": "https://coverartarchive.org/release/ff4092d7-f89e-4673-b062-a80772bcf53b/46860351119",
-            "thumbnails": {
-              "250": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp",
-              "500": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp",
-              "1200": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
-            },
-            "cached": "/covers/ff4092d7-f89e-4673-b062-a80772bcf53b--46860351119.webp"
           }
         }
       ]
@@ -1220,13 +1221,13 @@
       "release_groups": 9
     },
     {
-      "mbid": "a697ac23-9d82-45db-9c19-d72babbccfc9",
-      "name": "Ari Goldwag",
-      "release_groups": 8
+      "mbid": "8b2b465a-7c69-4279-bdaf-50e26fc1fe3e",
+      "name": "Yoni Z",
+      "release_groups": 9
     },
     {
-      "mbid": "b38b05f4-ac5a-42ef-99f7-57a2b9620bfb",
-      "name": "Chesky Schwartz",
+      "mbid": "a697ac23-9d82-45db-9c19-d72babbccfc9",
+      "name": "Ari Goldwag",
       "release_groups": 8
     }
   ],
