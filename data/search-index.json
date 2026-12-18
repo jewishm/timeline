@@ -1,7 +1,7 @@
 {
   "collection_mbid": "45d6a632-9366-4fac-8a9e-bf04734172b9",
   "artist_count": 1875,
-  "release_group_count": 8494,
+  "release_group_count": 8500,
   "artists": [
     {
       "mbid": "51cb99a5-ce66-4611-9d08-a6432c9560f9",
@@ -3675,7 +3675,7 @@
     {
       "mbid": "9cd9d047-e47a-45b4-b70f-8c3f213be05b",
       "name": "EZZI",
-      "release_count": 9,
+      "release_count": 11,
       "terms": [
         "ezzi"
       ]
@@ -5741,7 +5741,7 @@
     {
       "mbid": "0d7823b4-58df-4949-9a56-1fb235fd652d",
       "name": "Mendel Markel",
-      "release_count": 19,
+      "release_count": 20,
       "terms": [
         "mendel markel",
         "markel mendel"
@@ -6421,7 +6421,7 @@
     {
       "mbid": "934b4956-89ee-4044-8f7a-41a3b8e00e17",
       "name": "Moshe Auslander",
-      "release_count": 11,
+      "release_count": 12,
       "terms": [
         "moshe auslander",
         "auslander moshe"
@@ -9100,7 +9100,7 @@
     {
       "mbid": "ffcd665c-f0af-4d96-bd50-9c999af140e8",
       "name": "Shlomo Lipman",
-      "release_count": 10,
+      "release_count": 11,
       "terms": [
         "shlomo lipman",
         "lipman shlomo",
@@ -11971,7 +11971,7 @@
     {
       "mbid": "b12c4c80-01c4-40fe-9d02-faf70393d1a5",
       "name": "Yosef Gestetner",
-      "release_count": 4,
+      "release_count": 5,
       "terms": [
         "yosef gestetner",
         "yosef shmuel gestetner",
@@ -16363,11 +16363,13 @@
     {
       "mbid": "f5070560-15df-4e9a-b643-728d78f5e4bc",
       "name": "מנדי גולדברג",
-      "release_count": 13,
+      "release_count": 14,
       "terms": [
         "מנדי גולדברג",
         "goldberg mendy",
-        "mendi goldberg"
+        "mendi goldberg",
+        "יעקב מנחם מנדל גולדברג",
+        "גולדברג יעקב מנחם מנדל"
       ]
     },
     {
@@ -411008,6 +411010,70 @@
       "cover_caa": "https://coverartarchive.org/release/aa6e38ea-b70a-408f-b82e-5ab97728c4c1/45878569852-250.jpg"
     },
     {
+      "mbid": "70f96693-b870-481c-bbb7-c874abe764ed",
+      "title": "See The Sun",
+      "artist_credit": "Yosef Gestetner & EZZI",
+      "artist_mbids": [
+        "b12c4c80-01c4-40fe-9d02-faf70393d1a5",
+        "9cd9d047-e47a-45b4-b70f-8c3f213be05b"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "b12c4c80-01c4-40fe-9d02-faf70393d1a5",
+          "name": "Yosef Gestetner",
+          "position": 0,
+          "credit_name": "Yosef Gestetner",
+          "join_phrase": " & "
+        },
+        {
+          "mbid": "9cd9d047-e47a-45b4-b70f-8c3f213be05b",
+          "name": "EZZI",
+          "position": 1,
+          "credit_name": "EZZI",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 8,
+      "day": 2,
+      "cover": null,
+      "musicbrainz_url": "https://musicbrainz.org/release-group/70f96693-b870-481c-bbb7-c874abe764ed",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/04vQhbT0ViB4BV4bSEMe0N"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6794951963"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1038808632"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/546641031"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/see-the-sun-yosef-gestetner-amp-ezzi/l1u7qkcob6ago"
+        }
+      ],
+      "terms": [
+        "see the sun",
+        "yosef gestetner ezzi"
+      ]
+    },
+    {
       "mbid": "803e241b-80a6-4fe1-b129-076ba7d2e058",
       "title": "שולי רנד",
       "artist_credit": "שולי רנד",
@@ -433873,6 +433939,63 @@
       "cover_caa": "https://coverartarchive.org/release/159bf7ab-4ee0-47d6-9401-4333d7d39c7c/46913358027-250.jpg"
     },
     {
+      "mbid": "1fa6fdce-fb82-46c7-8911-edac3defe10c",
+      "title": "Your Light",
+      "artist_credit": "EZZI",
+      "artist_mbids": [
+        "9cd9d047-e47a-45b4-b70f-8c3f213be05b"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "9cd9d047-e47a-45b4-b70f-8c3f213be05b",
+          "name": "EZZI",
+          "position": 0,
+          "credit_name": "EZZI",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "cover": "/covers/f1710433-3609-479d-b357-b78c6371002d--47002874195.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/1fa6fdce-fb82-46c7-8911-edac3defe10c",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/6drCLPYmfKFAn6zXC3ncBa"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6841729562"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1160241141"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/584102295"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/your-light-ezzi/so27wbhtxl5s8"
+        }
+      ],
+      "terms": [
+        "your light",
+        "ezzi"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/f1710433-3609-479d-b357-b78c6371002d/47002874195-250.jpg"
+    },
+    {
       "mbid": "c2ef3de6-8dd5-4ad2-bf3c-3dc7a4a716d8",
       "title": "Kelim Shel Ohr",
       "artist_credit": "Israel Portnoy",
@@ -434089,6 +434212,63 @@
         "joey newcomb"
       ],
       "cover_caa": "https://coverartarchive.org/release/da849276-e27a-44ab-b6dd-c7fb249cd8f2/46926518240-250.jpg"
+    },
+    {
+      "mbid": "f367dff6-e4b5-435b-9f93-4c7dbe0a4b2f",
+      "title": "Bnai Heicholo",
+      "artist_credit": "Mendel Markel",
+      "artist_mbids": [
+        "0d7823b4-58df-4949-9a56-1fb235fd652d"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "0d7823b4-58df-4949-9a56-1fb235fd652d",
+          "name": "Mendel Markel",
+          "position": 0,
+          "credit_name": "Mendel Markel",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 7,
+      "cover": "/covers/39a25ec4-ba0d-4368-af88-daa2ea77614f--47002862953.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f367dff6-e4b5-435b-9f93-4c7dbe0a4b2f",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/79scWgWBXamH7qcfwR7a1s"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6844330626"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1164741632"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/585986318"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/bnai-heicholo-mendel-markel/uwe39tuelk9m9"
+        }
+      ],
+      "terms": [
+        "bnai heicholo",
+        "mendel markel"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/39a25ec4-ba0d-4368-af88-daa2ea77614f/47002862953-250.jpg"
     },
     {
       "mbid": "a4bb024b-7be3-4d0b-b426-836090f27689",
@@ -436399,13 +436579,18 @@
       "year": 2026,
       "month": 12,
       "day": 16,
-      "cover": null,
+      "cover": "/covers/bbf4c3d8-26ec-41e9-b808-60e1f8914138--47002633102.webp",
       "musicbrainz_url": "https://musicbrainz.org/release-group/6106b931-3643-4cd4-9515-64d5e9e0097d",
       "actions": [
         {
           "site_label": "Spotify",
           "action_kind": "listen",
           "url": "https://open.spotify.com/album/0tU8qRGjMLD2eXvQtVUw57"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6848427603"
         },
         {
           "site_label": "Deezer",
@@ -436416,12 +436601,208 @@
           "site_label": "TIDAL",
           "action_kind": "listen",
           "url": "https://tidal.com/album/588513578"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "buy",
+          "url": "https://www.qobuz.com/us-en/album/soon-brother-shulem/h89rp8nsxfyyc"
+        },
+        {
+          "site_label": "Amazon",
+          "action_kind": "listen",
+          "url": "https://music.amazon.com/albums/B0HWJDHHW6"
         }
       ],
       "terms": [
         "soon brother",
         "shulem"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/bbf4c3d8-26ec-41e9-b808-60e1f8914138/47002633102-250.jpg"
+    },
+    {
+      "mbid": "f40963bb-8f22-4615-8839-67a896b07a4f",
+      "title": "Vayimaen",
+      "artist_credit": "Moshe Auslander",
+      "artist_mbids": [
+        "934b4956-89ee-4044-8f7a-41a3b8e00e17"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "934b4956-89ee-4044-8f7a-41a3b8e00e17",
+          "name": "Moshe Auslander",
+          "position": 0,
+          "credit_name": "Moshe Auslander",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 17,
+      "cover": "/covers/fd3747cb-9a24-4c3e-b365-424a35f375ef--47003909162.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f40963bb-8f22-4615-8839-67a896b07a4f",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/22FCv5xJfWQHinw9ijDMHK"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6842311256"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1161233301"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/584504279"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/vayimaen-thank-you-hashem-amp-moshe-auslander/de5mm99otkpax"
+        }
+      ],
+      "terms": [
+        "vayimaen",
+        "moshe auslander"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/fd3747cb-9a24-4c3e-b365-424a35f375ef/47003909162-250.jpg"
+    },
+    {
+      "mbid": "9f0c680b-0012-4a76-8be1-0ad9e90124b1",
+      "title": "Me Again",
+      "artist_credit": "Shlomo Lipman",
+      "artist_mbids": [
+        "ffcd665c-f0af-4d96-bd50-9c999af140e8"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "ffcd665c-f0af-4d96-bd50-9c999af140e8",
+          "name": "Shlomo Lipman",
+          "position": 0,
+          "credit_name": "Shlomo Lipman",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 17,
+      "cover": null,
+      "musicbrainz_url": "https://musicbrainz.org/release-group/9f0c680b-0012-4a76-8be1-0ad9e90124b1",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/1usxY4RxLEf0MX5kkgF972"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6846875129"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1169183272"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/587492954"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/me-again-shlomo-lipman/a599qom5gxp6u"
+        }
+      ],
+      "terms": [
+        "me again",
+        "shlomo lipman"
       ]
+    },
+    {
+      "mbid": "7053bd88-6b30-4b73-8e43-cf2a1cbcef98",
+      "title": "מענדיס הארץ",
+      "artist_credit": "מנדי גולדברג",
+      "artist_mbids": [
+        "f5070560-15df-4e9a-b643-728d78f5e4bc"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "f5070560-15df-4e9a-b643-728d78f5e4bc",
+          "name": "מנדי גולדברג",
+          "position": 0,
+          "credit_name": "מנדי גולדברג",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Album",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 17,
+      "cover": "/covers/67dabd8a-fff7-404f-92b6-05fbf16f6031--47003865134.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/7053bd88-6b30-4b73-8e43-cf2a1cbcef98",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/6UGox80WXdcRIGcibMdePR"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6848393894"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1171698692"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/588517492"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-/e9cetswaxuhr5"
+        },
+        {
+          "site_label": "Amazon",
+          "action_kind": "listen",
+          "url": "https://music.amazon.com/albums/B0HWJ7M791"
+        },
+        {
+          "site_label": "SoundCloud",
+          "action_kind": "listen",
+          "url": "https://soundcloud.com/mndygvldbrg/sets/vamnb6l6gfqe"
+        },
+        {
+          "site_label": "audiomack.com",
+          "action_kind": "listen",
+          "url": "https://audiomack.com/mndy-gwldbrg/album/mndys-hrz"
+        }
+      ],
+      "terms": [
+        "מענדיס הארץ",
+        "מנדי גולדברג"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/67dabd8a-fff7-404f-92b6-05fbf16f6031/47003865134-250.jpg"
     },
     {
       "mbid": "e4795a4c-7dca-44c3-a9de-0827203925c9",
