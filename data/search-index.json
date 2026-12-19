@@ -1,7 +1,7 @@
 {
   "collection_mbid": "45d6a632-9366-4fac-8a9e-bf04734172b9",
-  "artist_count": 1875,
-  "release_group_count": 8500,
+  "artist_count": 1877,
+  "release_group_count": 8504,
   "artists": [
     {
       "mbid": "51cb99a5-ce66-4611-9d08-a6432c9560f9",
@@ -578,7 +578,7 @@
     {
       "mbid": "7e225184-c719-44fd-943d-f0a6805bfece",
       "name": "Aron Judowitz",
-      "release_count": 1,
+      "release_count": 2,
       "terms": [
         "aron judowitz",
         "judowitz aron"
@@ -2818,6 +2818,15 @@
       ]
     },
     {
+      "mbid": "4213ce8c-5d71-44bb-878f-54c9a0e22046",
+      "name": "Dovid Cukier",
+      "release_count": 1,
+      "terms": [
+        "dovid cukier",
+        "cukier dovid"
+      ]
+    },
+    {
       "mbid": "144627ab-9308-4f37-9114-ab90e055ac48",
       "name": "Dovid Dachs",
       "release_count": 2,
@@ -4072,7 +4081,7 @@
     {
       "mbid": "39c454c4-55f9-4c61-b034-7d028982215f",
       "name": "Hershy Bleich",
-      "release_count": 8,
+      "release_count": 10,
       "terms": [
         "hershy bleich",
         "bleich hershy"
@@ -18492,6 +18501,16 @@
       "release_count": 1,
       "terms": [
         "שמילי הומינר"
+      ]
+    },
+    {
+      "mbid": "ddf2fb33-4354-4bce-ba85-49850e5632a5",
+      "name": "שמעון חנון",
+      "release_count": 1,
+      "terms": [
+        "שמעון חנון",
+        "chanun shimon",
+        "shimon chanun"
       ]
     },
     {
@@ -382251,6 +382270,63 @@
       "cover_caa": "https://coverartarchive.org/release/d8d4dd4a-f569-4930-953e-119470b905fd/44130326216-250.jpg"
     },
     {
+      "mbid": "40307080-8af3-4e0e-9f91-c0f8a9c439e1",
+      "title": "Chein",
+      "artist_credit": "Hershy Bleich",
+      "artist_mbids": [
+        "39c454c4-55f9-4c61-b034-7d028982215f"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "39c454c4-55f9-4c61-b034-7d028982215f",
+          "name": "Hershy Bleich",
+          "position": 0,
+          "credit_name": "Hershy Bleich",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 1,
+      "day": 16,
+      "cover": "/covers/88b23eae-49f1-41d4-9ebb-801117b06521--47006459158.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/40307080-8af3-4e0e-9f91-c0f8a9c439e1",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/2gTFtb4tyZ7OsbWI31T0C8"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/1869027534"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/897403782"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/489659902"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/chein-hershy-bleich/hbu8xlb6cingf"
+        }
+      ],
+      "terms": [
+        "chein",
+        "hershy bleich"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/88b23eae-49f1-41d4-9ebb-801117b06521/47006459158-250.jpg"
+    },
+    {
       "mbid": "d781ae82-22e6-48d1-9028-ae9cfbf90852",
       "title": "Resisei Lyla",
       "artist_credit": "Yosef Gutman",
@@ -386183,6 +386259,71 @@
         "ari fraser"
       ],
       "cover_caa": "https://coverartarchive.org/release/3ae1a959-fc8e-4c32-a88e-e8c9efb2608d/44286851430-250.jpg"
+    },
+    {
+      "mbid": "2f53ffb5-8bc2-483b-8c4e-89659487ef7b",
+      "title": "V’ani Zois Brisi",
+      "artist_credit": "Aron Judowitz & Dovid Cukier",
+      "artist_mbids": [
+        "7e225184-c719-44fd-943d-f0a6805bfece",
+        "4213ce8c-5d71-44bb-878f-54c9a0e22046"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "7e225184-c719-44fd-943d-f0a6805bfece",
+          "name": "Aron Judowitz",
+          "position": 0,
+          "credit_name": "Aron Judowitz",
+          "join_phrase": " & "
+        },
+        {
+          "mbid": "4213ce8c-5d71-44bb-878f-54c9a0e22046",
+          "name": "Dovid Cukier",
+          "position": 1,
+          "credit_name": "Dovid Cukier",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Album",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 2,
+      "day": 6,
+      "cover": "/covers/9102f756-5b79-456d-8c58-f3a447c164e2--47007287100.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/2f53ffb5-8bc2-483b-8c4e-89659487ef7b",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/6jwjLSDBw0n8b0j0Ulff9m"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/1876862130"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/915857251"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/497786571"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/vani-zois-brisi-aron-judowitz-amp-dovid-cukier/gygqqfq027p6g"
+        }
+      ],
+      "terms": [
+        "v ani zois brisi",
+        "aron judowitz dovid cukier"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/9102f756-5b79-456d-8c58-f3a447c164e2/47007287100-250.jpg"
     },
     {
       "mbid": "e2d1d64c-752c-48a1-a0f2-3ef634b32614",
@@ -392587,6 +392728,63 @@
         "zalmen schnitzler shea berko"
       ],
       "cover_caa": "https://coverartarchive.org/release/19588f2c-da19-4b2e-8f5a-68ba16cc8fdf/44726517630-250.jpg"
+    },
+    {
+      "mbid": "f0b2c216-bee3-4409-a661-8bc62da5b34b",
+      "title": "ממקומו",
+      "artist_credit": "שמעון חנון",
+      "artist_mbids": [
+        "ddf2fb33-4354-4bce-ba85-49850e5632a5"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "ddf2fb33-4354-4bce-ba85-49850e5632a5",
+          "name": "שמעון חנון",
+          "position": 0,
+          "credit_name": "שמעון חנון",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 3,
+      "day": 18,
+      "cover": "/covers/f7a5dc93-38ec-4e79-afb8-53e0f5f95668--47007265517.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f0b2c216-bee3-4409-a661-8bc62da5b34b",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/5kWOk34JNUyqxqyOm0tRMz"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/1888742674"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/948429231"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/510541713"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-/t19z90bik7ee5"
+        }
+      ],
+      "terms": [
+        "ממקומו",
+        "שמעון חנון"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/f7a5dc93-38ec-4e79-afb8-53e0f5f95668/47007265517-250.jpg"
     },
     {
       "mbid": "4ef77f01-a5b7-41cf-884e-7042f6db4ff4",
@@ -411449,6 +411647,63 @@
         "קובי מירסקי אברומי וינברג"
       ],
       "cover_caa": "https://coverartarchive.org/release/52e780dd-fea9-41d9-93c4-fafa67a73dc6/46094598802-250.jpg"
+    },
+    {
+      "mbid": "7043e73d-1176-4553-ab38-bb96ef90c6b8",
+      "title": "Mein Tafkid",
+      "artist_credit": "Hershy Bleich",
+      "artist_mbids": [
+        "39c454c4-55f9-4c61-b034-7d028982215f"
+      ],
+      "credited_artists": [
+        {
+          "mbid": "39c454c4-55f9-4c61-b034-7d028982215f",
+          "name": "Hershy Bleich",
+          "position": 0,
+          "credit_name": "Hershy Bleich",
+          "join_phrase": ""
+        }
+      ],
+      "secondary_types": [],
+      "primary_type": "Single",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 8,
+      "day": 5,
+      "cover": "/covers/eefa1113-3fb4-4788-b0c3-b7c93ad71efc--47006454404.webp",
+      "musicbrainz_url": "https://musicbrainz.org/release-group/7043e73d-1176-4553-ab38-bb96ef90c6b8",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/5ySYrfqICVqc7434SYKNVg"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/us/album/6797692867"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/1045507432"
+        },
+        {
+          "site_label": "TIDAL",
+          "action_kind": "listen",
+          "url": "https://tidal.com/album/548924482"
+        },
+        {
+          "site_label": "Qobuz",
+          "action_kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/mein-tafkid-hershy-bleich/x4jnoxv7in8dq"
+        }
+      ],
+      "terms": [
+        "mein tafkid",
+        "hershy bleich"
+      ],
+      "cover_caa": "https://coverartarchive.org/release/eefa1113-3fb4-4788-b0c3-b7c93ad71efc/47006454404-250.jpg"
     },
     {
       "mbid": "55688c2b-411f-4ecf-af78-e8ec469b5cab",

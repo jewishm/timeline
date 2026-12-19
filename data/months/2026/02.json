@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 2,
   "stats": {
-    "release_groups": 94,
-    "with_cover_art": 94,
-    "with_action_links": 91,
+    "release_groups": 95,
+    "with_cover_art": 95,
+    "with_action_links": 92,
     "future_releases": 0,
     "types": {
-      "Album": 28,
+      "Album": 29,
       "EP": 6,
       "Single": 60
     },
     "services": {
-      "spotify": 90,
-      "deezer": 87,
-      "tidal": 86,
-      "apple_music": 56,
-      "qobuz": 11,
+      "spotify": 91,
+      "deezer": 88,
+      "tidal": 87,
+      "apple_music": 57,
+      "qobuz": 12,
       "youtube_music": 1,
       "mostly_music": 1,
       "24six": 1
@@ -3708,6 +3708,231 @@
           "source": "release",
           "source_release_mbid": "3ae1a959-fc8e-4c32-a88e-e8c9efb2608d",
           "url": "https://tidal.com/album/491002961"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "2f53ffb5-8bc2-483b-8c4e-89659487ef7b",
+      "title": "V’ani Zois Brisi",
+      "artist_credit": "Aron Judowitz & Dovid Cukier",
+      "credited_artists": [
+        {
+          "mbid": "7e225184-c719-44fd-943d-f0a6805bfece",
+          "name": "Aron Judowitz",
+          "position": 0,
+          "credit_name": "Aron Judowitz",
+          "join_phrase": " & "
+        },
+        {
+          "mbid": "4213ce8c-5d71-44bb-878f-54c9a0e22046",
+          "name": "Dovid Cukier",
+          "position": 1,
+          "credit_name": "Dovid Cukier",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "7e225184-c719-44fd-943d-f0a6805bfece",
+          "name": "Aron Judowitz"
+        },
+        {
+          "mbid": "4213ce8c-5d71-44bb-878f-54c9a0e22046",
+          "name": "Dovid Cukier"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-02-06",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 2,
+      "day": 6,
+      "release_count": 1,
+      "release_mbids": [
+        "9102f756-5b79-456d-8c58-f3a447c164e2"
+      ],
+      "cover_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+      "cover_art": {
+        "release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+        "image_id": 47007287100,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/9102f756-5b79-456d-8c58-f3a447c164e2/47007287100",
+        "thumbnails": {
+          "250": "/covers/9102f756-5b79-456d-8c58-f3a447c164e2--47007287100.webp",
+          "500": "/covers/9102f756-5b79-456d-8c58-f3a447c164e2--47007287100.webp",
+          "1200": "/covers/9102f756-5b79-456d-8c58-f3a447c164e2--47007287100.webp"
+        },
+        "cached": "/covers/9102f756-5b79-456d-8c58-f3a447c164e2--47007287100.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/2f53ffb5-8bc2-483b-8c4e-89659487ef7b",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://music.apple.com/us/album/1876862130"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://music.apple.com/us/album/1876862130"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://open.spotify.com/album/6jwjLSDBw0n8b0j0Ulff9m"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://tidal.com/album/497786571"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://www.deezer.com/album/915857251"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://www.qobuz.com/us-en/album/vani-zois-brisi-aron-judowitz-amp-dovid-cukier/gygqqfq027p6g"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://www.qobuz.com/us-en/album/vani-zois-brisi-aron-judowitz-amp-dovid-cukier/gygqqfq027p6g"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/6jwjLSDBw0n8b0j0Ulff9m"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/1876862130"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/915857251"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/497786571"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/vani-zois-brisi-aron-judowitz-amp-dovid-cukier/gygqqfq027p6g"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://open.spotify.com/album/6jwjLSDBw0n8b0j0Ulff9m"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://music.apple.com/us/album/1876862130"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://www.deezer.com/album/915857251"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://tidal.com/album/497786571"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "9102f756-5b79-456d-8c58-f3a447c164e2",
+          "url": "https://www.qobuz.com/us-en/album/vani-zois-brisi-aron-judowitz-amp-dovid-cukier/gygqqfq027p6g"
         }
       ],
       "references": [],
