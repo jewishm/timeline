@@ -1903,25 +1903,26 @@
       "year": 2001,
       "month": null,
       "day": null,
-      "release_count": 2,
+      "release_count": 3,
       "release_mbids": [
         "76c44593-e66d-447d-844e-1e7e72564126",
-        "794c4ecb-a4d6-420f-9623-e35bcc460a17"
+        "794c4ecb-a4d6-420f-9623-e35bcc460a17",
+        "95bce44f-d7a7-4d60-b5b2-f138e5197c60"
       ],
-      "cover_release_mbid": "76c44593-e66d-447d-844e-1e7e72564126",
+      "cover_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
       "cover_art": {
-        "release_mbid": "76c44593-e66d-447d-844e-1e7e72564126",
-        "image_id": 36838814062,
+        "release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+        "image_id": 47020854533,
         "mime_type": "image/jpeg",
         "ordering": 1,
         "source": "front_art_fallback",
-        "original": "https://coverartarchive.org/release/76c44593-e66d-447d-844e-1e7e72564126/36838814062",
+        "original": "https://coverartarchive.org/release/95bce44f-d7a7-4d60-b5b2-f138e5197c60/47020854533",
         "thumbnails": {
-          "250": "/covers/76c44593-e66d-447d-844e-1e7e72564126--36838814062.webp",
-          "500": "/covers/76c44593-e66d-447d-844e-1e7e72564126--36838814062.webp",
-          "1200": "/covers/76c44593-e66d-447d-844e-1e7e72564126--36838814062.webp"
+          "250": "/covers/95bce44f-d7a7-4d60-b5b2-f138e5197c60--47020854533.webp",
+          "500": "/covers/95bce44f-d7a7-4d60-b5b2-f138e5197c60--47020854533.webp",
+          "1200": "/covers/95bce44f-d7a7-4d60-b5b2-f138e5197c60--47020854533.webp"
         },
-        "cached": "/covers/76c44593-e66d-447d-844e-1e7e72564126--36838814062.webp"
+        "cached": "/covers/95bce44f-d7a7-4d60-b5b2-f138e5197c60--47020854533.webp"
       },
       "musicbrainz_url": "https://musicbrainz.org/release-group/b4ff2849-192a-480b-bd91-22cb8c66650e",
       "links": [
@@ -1992,6 +1993,28 @@
           "url": "https://mostlymusic.com/products/maaminim-bnei-maaminim-cd"
         },
         {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://music.apple.com/us/album/1856671292"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://music.apple.com/us/album/1856671292"
+        },
+        {
           "site_key": "spotify",
           "site_label": "Spotify",
           "domain": "open.spotify.com",
@@ -2003,6 +2026,28 @@
           "url": "https://open.spotify.com/album/2bFEbwhZZxmuB05Tl3sg4J"
         },
         {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://open.spotify.com/album/3yDtv7I3sRjyZWrLXQZkwm"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://tidal.com/album/477358163"
+        },
+        {
           "site_key": "amazon",
           "site_label": "Amazon",
           "domain": "amazon.com",
@@ -2010,8 +2055,41 @@
           "action": true,
           "action_kind": "buy",
           "source": "release",
-          "source_release_mbid": "794c4ecb-a4d6-420f-9623-e35bcc460a17",
+          "source_release_mbid": "76c44593-e66d-447d-844e-1e7e72564126",
           "url": "https://www.amazon.com/gp/product/B008LCN7H2"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://www.deezer.com/album/865601562"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://www.qobuz.com/us-en/album/maaminim-bnei-maaminim-mordechai-ben-david/ib9pzh62kikcz"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://www.qobuz.com/us-en/album/maaminim-bnei-maaminim-mordechai-ben-david/ib9pzh62kikcz"
         }
       ],
       "preferred_links": {
@@ -2022,13 +2100,28 @@
         },
         "apple_music": {
           "label": "Apple Music",
-          "kind": "buy",
-          "url": "https://itunes.apple.com/us/album/id544823648"
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/1856671292"
         },
         "mostly_music": {
           "label": "Mostly Music",
           "kind": "buy",
           "url": "https://mostlymusic.com/products/maaminim-bnei-maaminim-cd"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/865601562"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/477358163"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/maaminim-bnei-maaminim-mordechai-ben-david/ib9pzh62kikcz"
         },
         "amazon": {
           "label": "Amazon",
@@ -2051,13 +2144,13 @@
         {
           "site_key": "apple_music",
           "site_label": "Apple Music",
-          "domain": "itunes.apple.com",
-          "relationship": "purchase for download",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
           "action": true,
-          "action_kind": "buy",
+          "action_kind": "listen",
           "source": "release",
-          "source_release_mbid": "76c44593-e66d-447d-844e-1e7e72564126",
-          "url": "https://itunes.apple.com/us/album/id544823648"
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://music.apple.com/us/album/1856671292"
         },
         {
           "site_key": "mostly_music",
@@ -2071,6 +2164,39 @@
           "url": "https://mostlymusic.com/products/maaminim-bnei-maaminim-cd"
         },
         {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://www.deezer.com/album/865601562"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://tidal.com/album/477358163"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "95bce44f-d7a7-4d60-b5b2-f138e5197c60",
+          "url": "https://www.qobuz.com/us-en/album/maaminim-bnei-maaminim-mordechai-ben-david/ib9pzh62kikcz"
+        },
+        {
           "site_key": "amazon",
           "site_label": "Amazon",
           "domain": "amazon.com",
@@ -2078,7 +2204,7 @@
           "action": true,
           "action_kind": "buy",
           "source": "release",
-          "source_release_mbid": "794c4ecb-a4d6-420f-9623-e35bcc460a17",
+          "source_release_mbid": "76c44593-e66d-447d-844e-1e7e72564126",
           "url": "https://www.amazon.com/gp/product/B008LCN7H2"
         }
       ],
