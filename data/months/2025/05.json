@@ -3,7 +3,7 @@
   "month": 5,
   "stats": {
     "release_groups": 66,
-    "with_cover_art": 65,
+    "with_cover_art": 66,
     "with_action_links": 66,
     "future_releases": 0,
     "types": {
@@ -8860,8 +8860,21 @@
       "release_mbids": [
         "55d93948-8331-4b74-8abe-e2893140095f"
       ],
-      "cover_release_mbid": null,
-      "cover_art": null,
+      "cover_release_mbid": "55d93948-8331-4b74-8abe-e2893140095f",
+      "cover_art": {
+        "release_mbid": "55d93948-8331-4b74-8abe-e2893140095f",
+        "image_id": 47025418712,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/55d93948-8331-4b74-8abe-e2893140095f/47025418712",
+        "thumbnails": {
+          "250": "/covers/55d93948-8331-4b74-8abe-e2893140095f--47025418712.webp",
+          "500": "/covers/55d93948-8331-4b74-8abe-e2893140095f--47025418712.webp",
+          "1200": "/covers/55d93948-8331-4b74-8abe-e2893140095f--47025418712.webp"
+        },
+        "cached": "/covers/55d93948-8331-4b74-8abe-e2893140095f--47025418712.webp"
+      },
       "musicbrainz_url": "https://musicbrainz.org/release-group/bac9eae4-da71-4ee4-bb0e-eb13b41de978",
       "links": [
         {
@@ -8990,7 +9003,7 @@
       ],
       "references": [],
       "has_action_links": true,
-      "has_cover_art": false,
+      "has_cover_art": true,
       "is_future": false
     },
     {
