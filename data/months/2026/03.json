@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 3,
   "stats": {
-    "release_groups": 107,
-    "with_cover_art": 107,
-    "with_action_links": 106,
+    "release_groups": 108,
+    "with_cover_art": 108,
+    "with_action_links": 107,
     "future_releases": 0,
     "types": {
       "Album": 29,
       "EP": 8,
-      "Single": 70
+      "Single": 71
     },
     "services": {
-      "spotify": 105,
-      "deezer": 104,
-      "apple_music": 95,
-      "tidal": 91,
-      "qobuz": 17,
+      "spotify": 106,
+      "deezer": 105,
+      "apple_music": 96,
+      "tidal": 92,
+      "qobuz": 18,
       "youtube_music": 4,
       "amazon": 4,
       "24six": 3,
@@ -8355,6 +8355,220 @@
           "source": "release",
           "source_release_mbid": "19588f2c-da19-4b2e-8f5a-68ba16cc8fdf",
           "url": "https://tidal.com/album/508786867"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "bcb0b16f-369d-485e-83c5-a5faa9241c33",
+      "title": "פלא פלאות",
+      "artist_credit": "אורי אברהם",
+      "credited_artists": [
+        {
+          "mbid": "f74892ed-9bec-4016-8a48-bb05a6470032",
+          "name": "אורי אברהם",
+          "position": 0,
+          "credit_name": "אורי אברהם",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "f74892ed-9bec-4016-8a48-bb05a6470032",
+          "name": "אורי אברהם"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-03-18",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 3,
+      "day": 18,
+      "release_count": 1,
+      "release_mbids": [
+        "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e"
+      ],
+      "cover_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+      "cover_art": {
+        "release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+        "image_id": 47038166191,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e/47038166191",
+        "thumbnails": {
+          "250": "/covers/dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e--47038166191.webp",
+          "500": "/covers/dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e--47038166191.webp",
+          "1200": "/covers/dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e--47038166191.webp"
+        },
+        "cached": "/covers/dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e--47038166191.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/bcb0b16f-369d-485e-83c5-a5faa9241c33",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://music.apple.com/us/album/1885996680"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://music.apple.com/us/album/1885996680"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://open.spotify.com/album/7puN2HBaTwUELgpKCPziUl"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://tidal.com/album/508010702"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://www.deezer.com/album/942230411"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://www.qobuz.com/us-en/album/-/hepkgfd9hjcut"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://www.qobuz.com/us-en/album/-/hepkgfd9hjcut"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/7puN2HBaTwUELgpKCPziUl"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/1885996680"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/942230411"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/508010702"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-/hepkgfd9hjcut"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://open.spotify.com/album/7puN2HBaTwUELgpKCPziUl"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://music.apple.com/us/album/1885996680"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://www.deezer.com/album/942230411"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://tidal.com/album/508010702"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "dab1f3a7-0b54-439b-9c6b-9caa6f4ff18e",
+          "url": "https://www.qobuz.com/us-en/album/-/hepkgfd9hjcut"
         }
       ],
       "references": [],

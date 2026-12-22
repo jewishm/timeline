@@ -1,13 +1,13 @@
 {
   "year": 2004,
   "stats": {
-    "release_groups": 47,
-    "dated_release_groups": 27,
+    "release_groups": 48,
+    "dated_release_groups": 28,
     "year_only_release_groups": 20,
-    "artists": 43,
-    "months_with_releases": 10,
+    "artists": 44,
+    "months_with_releases": 11,
     "types": {
-      "Album": 45,
+      "Album": 46,
       "EP": 1,
       "Other": 1
     }
@@ -210,9 +210,33 @@
     },
     {
       "month": 4,
-      "release_groups": 0,
-      "types": {},
-      "featured": []
+      "release_groups": 1,
+      "types": {
+        "Album": 1
+      },
+      "featured": [
+        {
+          "release_group_mbid": "e65fe6f4-7b2c-4d8f-bb51-568422b89f78",
+          "title": "Likras Shabbos",
+          "artist_credit": "Dudi Kalish",
+          "primary_type": "Album",
+          "day": 12,
+          "cover_art": {
+            "release_mbid": "f05c4cce-c722-4e91-97bd-5f27d52a6c5f",
+            "image_id": 47034842052,
+            "mime_type": "image/jpeg",
+            "ordering": 1,
+            "source": "front_art_fallback",
+            "original": "https://coverartarchive.org/release/f05c4cce-c722-4e91-97bd-5f27d52a6c5f/47034842052",
+            "thumbnails": {
+              "250": "/covers/f05c4cce-c722-4e91-97bd-5f27d52a6c5f--47034842052.webp",
+              "500": "/covers/f05c4cce-c722-4e91-97bd-5f27d52a6c5f--47034842052.webp",
+              "1200": "/covers/f05c4cce-c722-4e91-97bd-5f27d52a6c5f--47034842052.webp"
+            },
+            "cached": "/covers/f05c4cce-c722-4e91-97bd-5f27d52a6c5f--47034842052.webp"
+          }
+        }
+      ]
     },
     {
       "month": 5,
@@ -678,6 +702,11 @@
       "release_groups": 1
     },
     {
+      "mbid": "662128ca-e462-4bd9-9cf2-e81967e8bd83",
+      "name": "Dudi Kalish",
+      "release_groups": 1
+    },
+    {
       "mbid": "7c17b542-f232-4ef8-abb8-8815923bde78",
       "name": "Efraim Mendelson",
       "release_groups": 1
@@ -690,11 +719,6 @@
     {
       "mbid": "30d2e9dd-8a19-4f2e-8c7e-b603393f1984",
       "name": "Fischel Schachter",
-      "release_groups": 1
-    },
-    {
-      "mbid": "9b07b812-d26e-4627-a3b3-bceaade730e7",
-      "name": "Lev Tahor",
       "release_groups": 1
     }
   ],
