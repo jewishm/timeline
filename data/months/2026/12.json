@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 92,
-    "with_cover_art": 89,
-    "with_action_links": 92,
+    "release_groups": 96,
+    "with_cover_art": 93,
+    "with_action_links": 96,
     "future_releases": 0,
     "types": {
-      "Album": 30,
+      "Album": 31,
       "EP": 2,
-      "Single": 60
+      "Single": 63
     },
     "services": {
-      "spotify": 91,
-      "apple_music": 89,
-      "tidal": 87,
-      "deezer": 86,
-      "qobuz": 74,
+      "spotify": 95,
+      "apple_music": 93,
+      "tidal": 91,
+      "deezer": 90,
+      "qobuz": 77,
       "youtube_music": 7,
       "other": 5,
       "amazon": 5,
@@ -5353,6 +5353,231 @@
       "is_future": false
     },
     {
+      "release_group_mbid": "2593c5db-2fff-427d-a5f5-6898b9914256",
+      "title": "Neshomele",
+      "artist_credit": "Eli Marcus & Leibel Lazaroff",
+      "credited_artists": [
+        {
+          "mbid": "c39bb1e8-9a76-4f56-9634-fa0c499fbc90",
+          "name": "Eli Marcus",
+          "position": 0,
+          "credit_name": "Eli Marcus",
+          "join_phrase": " & "
+        },
+        {
+          "mbid": "4db4ab68-f936-45a6-b93a-54e444a1c437",
+          "name": "Leibel Lazaroff",
+          "position": 1,
+          "credit_name": "Leibel Lazaroff",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "c39bb1e8-9a76-4f56-9634-fa0c499fbc90",
+          "name": "Eli Marcus"
+        },
+        {
+          "mbid": "4db4ab68-f936-45a6-b93a-54e444a1c437",
+          "name": "Leibel Lazaroff"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-12-06",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "release_count": 1,
+      "release_mbids": [
+        "2cf78098-4a94-4ef1-963b-52d5931f3c56"
+      ],
+      "cover_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+      "cover_art": {
+        "release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+        "image_id": 47041825939,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/2cf78098-4a94-4ef1-963b-52d5931f3c56/47041825939",
+        "thumbnails": {
+          "250": "/covers/2cf78098-4a94-4ef1-963b-52d5931f3c56--47041825939.webp",
+          "500": "/covers/2cf78098-4a94-4ef1-963b-52d5931f3c56--47041825939.webp",
+          "1200": "/covers/2cf78098-4a94-4ef1-963b-52d5931f3c56--47041825939.webp"
+        },
+        "cached": "/covers/2cf78098-4a94-4ef1-963b-52d5931f3c56--47041825939.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/2593c5db-2fff-427d-a5f5-6898b9914256",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://music.apple.com/us/album/6843599312"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://music.apple.com/us/album/6843599312"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://open.spotify.com/album/4vTSZ1IS1Dqbs0Oz79LMsR"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://tidal.com/album/585492377"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://www.deezer.com/album/1163451162"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://www.qobuz.com/us-en/album/neshomele-eli-marcus-amp-leibel-lazaroff/rce7ek5nheqif"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://www.qobuz.com/us-en/album/neshomele-eli-marcus-amp-leibel-lazaroff/rce7ek5nheqif"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/4vTSZ1IS1Dqbs0Oz79LMsR"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6843599312"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1163451162"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/585492377"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/neshomele-eli-marcus-amp-leibel-lazaroff/rce7ek5nheqif"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://open.spotify.com/album/4vTSZ1IS1Dqbs0Oz79LMsR"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://music.apple.com/us/album/6843599312"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://www.deezer.com/album/1163451162"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://tidal.com/album/585492377"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2cf78098-4a94-4ef1-963b-52d5931f3c56",
+          "url": "https://www.qobuz.com/us-en/album/neshomele-eli-marcus-amp-leibel-lazaroff/rce7ek5nheqif"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
       "release_group_mbid": "1fa6fdce-fb82-46c7-8911-edac3defe10c",
       "title": "Your Light",
       "artist_credit": "EZZI",
@@ -10042,6 +10267,227 @@
           "source": "release",
           "source_release_mbid": "a25788a2-6e3c-4206-b5ea-8f42168ffb7d",
           "url": "https://www.qobuz.com/us-en/album/-/c64mub1fljeyf"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "333d9d82-3971-40bf-935a-638139da28b7",
+      "title": "בצאת ישראל",
+      "artist_credit": "פיני איינהורן מארח את מוטי פלס",
+      "credited_artists": [
+        {
+          "mbid": "d2f90990-11ef-46ee-9b63-74a242526bf7",
+          "name": "פיני איינהורן",
+          "position": 0,
+          "credit_name": "פיני איינהורן",
+          "join_phrase": " מארח את "
+        },
+        {
+          "mbid": "dc59be16-eeb2-4cca-a526-5909334416bc",
+          "name": "מוטי פלס",
+          "position": 1,
+          "credit_name": "מוטי פלס",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "d2f90990-11ef-46ee-9b63-74a242526bf7",
+          "name": "פיני איינהורן"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-12-09",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "release_count": 1,
+      "release_mbids": [
+        "2baa840a-0340-4e1a-b0bb-18a3e352f620"
+      ],
+      "cover_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+      "cover_art": {
+        "release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+        "image_id": 47041787908,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/2baa840a-0340-4e1a-b0bb-18a3e352f620/47041787908",
+        "thumbnails": {
+          "250": "/covers/2baa840a-0340-4e1a-b0bb-18a3e352f620--47041787908.webp",
+          "500": "/covers/2baa840a-0340-4e1a-b0bb-18a3e352f620--47041787908.webp",
+          "1200": "/covers/2baa840a-0340-4e1a-b0bb-18a3e352f620--47041787908.webp"
+        },
+        "cached": "/covers/2baa840a-0340-4e1a-b0bb-18a3e352f620--47041787908.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/333d9d82-3971-40bf-935a-638139da28b7",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://music.apple.com/us/album/6845514522"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://music.apple.com/us/album/6845514522"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://open.spotify.com/album/15L04FR0lHe98YGhtlBs1Y"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://tidal.com/album/586712415"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://www.deezer.com/album/1166807772"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://www.qobuz.com/us-en/album/-pini-einhorn-/lgq6xlc963dgu"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://www.qobuz.com/us-en/album/-pini-einhorn-/lgq6xlc963dgu"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/15L04FR0lHe98YGhtlBs1Y"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6845514522"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1166807772"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/586712415"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-pini-einhorn-/lgq6xlc963dgu"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://open.spotify.com/album/15L04FR0lHe98YGhtlBs1Y"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://music.apple.com/us/album/6845514522"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://www.deezer.com/album/1166807772"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://tidal.com/album/586712415"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "2baa840a-0340-4e1a-b0bb-18a3e352f620",
+          "url": "https://www.qobuz.com/us-en/album/-pini-einhorn-/lgq6xlc963dgu"
         }
       ],
       "references": [],
@@ -18541,6 +18987,220 @@
       "is_future": false
     },
     {
+      "release_group_mbid": "ec88b55e-13a3-4f21-80e2-058fae1aadf0",
+      "title": "To look for what He is looking for",
+      "artist_credit": "Chaim Ghoori Unplugged",
+      "credited_artists": [
+        {
+          "mbid": "59e7ee87-e9fb-49a0-ae7b-b1ed4ff5293b",
+          "name": "Chaim Ghoori",
+          "position": 0,
+          "credit_name": "Chaim Ghoori Unplugged",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "59e7ee87-e9fb-49a0-ae7b-b1ed4ff5293b",
+          "name": "Chaim Ghoori"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [],
+      "first_release_date": "2026-12-21",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 21,
+      "release_count": 1,
+      "release_mbids": [
+        "916e9c10-7027-40c6-bf94-3d36fd156302"
+      ],
+      "cover_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+      "cover_art": {
+        "release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+        "image_id": 47044043420,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/916e9c10-7027-40c6-bf94-3d36fd156302/47044043420",
+        "thumbnails": {
+          "250": "/covers/916e9c10-7027-40c6-bf94-3d36fd156302--47044043420.webp",
+          "500": "/covers/916e9c10-7027-40c6-bf94-3d36fd156302--47044043420.webp",
+          "1200": "/covers/916e9c10-7027-40c6-bf94-3d36fd156302--47044043420.webp"
+        },
+        "cached": "/covers/916e9c10-7027-40c6-bf94-3d36fd156302--47044043420.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/ec88b55e-13a3-4f21-80e2-058fae1aadf0",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://music.apple.com/us/album/6850817427"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://music.apple.com/us/album/6850817427"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://open.spotify.com/album/03icMSgZxnS9mhcYvn9cez"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://tidal.com/album/589982356"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://www.deezer.com/album/1175799171"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://www.qobuz.com/us-en/album/to-look-for-what-he-is-looking-for-chaim-ghoori-unplugged/o16ynmlzwlpx3"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://www.qobuz.com/us-en/album/to-look-for-what-he-is-looking-for-chaim-ghoori-unplugged/o16ynmlzwlpx3"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/03icMSgZxnS9mhcYvn9cez"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6850817427"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1175799171"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/589982356"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/to-look-for-what-he-is-looking-for-chaim-ghoori-unplugged/o16ynmlzwlpx3"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://open.spotify.com/album/03icMSgZxnS9mhcYvn9cez"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://music.apple.com/us/album/6850817427"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://www.deezer.com/album/1175799171"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://tidal.com/album/589982356"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "916e9c10-7027-40c6-bf94-3d36fd156302",
+          "url": "https://www.qobuz.com/us-en/album/to-look-for-what-he-is-looking-for-chaim-ghoori-unplugged/o16ynmlzwlpx3"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
       "release_group_mbid": "a7c73639-092a-49c4-8768-52cbc1d690dd",
       "title": "Guts",
       "artist_credit": "Hershy Bleich",
@@ -19347,6 +20007,171 @@
           "source": "release",
           "source_release_mbid": "41480c09-c694-4afd-80c5-e72e9133c53d",
           "url": "https://www.qobuz.com/us-en/album/-/te59xafa57xkt"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "81c7ff35-9a91-4617-b300-958714bbfd81",
+      "title": "חננו השם",
+      "artist_credit": "הראל טל",
+      "credited_artists": [
+        {
+          "mbid": "55eea864-a3f7-450c-a6e7-a67cf7888abe",
+          "name": "הראל טל",
+          "position": 0,
+          "credit_name": "הראל טל",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "55eea864-a3f7-450c-a6e7-a67cf7888abe",
+          "name": "הראל טל"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-12-22",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 22,
+      "release_count": 1,
+      "release_mbids": [
+        "e6e8468f-0aa5-45de-897b-9bdfac6d116b"
+      ],
+      "cover_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+      "cover_art": {
+        "release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+        "image_id": 47041866890,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/e6e8468f-0aa5-45de-897b-9bdfac6d116b/47041866890",
+        "thumbnails": {
+          "250": "/covers/e6e8468f-0aa5-45de-897b-9bdfac6d116b--47041866890.webp",
+          "500": "/covers/e6e8468f-0aa5-45de-897b-9bdfac6d116b--47041866890.webp",
+          "1200": "/covers/e6e8468f-0aa5-45de-897b-9bdfac6d116b--47041866890.webp"
+        },
+        "cached": "/covers/e6e8468f-0aa5-45de-897b-9bdfac6d116b--47041866890.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/81c7ff35-9a91-4617-b300-958714bbfd81",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://music.apple.com/us/album/6850409200"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://open.spotify.com/album/4zoArSF1FZjFomDbtjsZK1"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://tidal.com/album/589779644"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://www.deezer.com/album/1175120111"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/4zoArSF1FZjFomDbtjsZK1"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6850409200"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1175120111"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/589779644"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://open.spotify.com/album/4zoArSF1FZjFomDbtjsZK1"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://music.apple.com/us/album/6850409200"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://www.deezer.com/album/1175120111"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
+          "url": "https://tidal.com/album/589779644"
         }
       ],
       "references": [],
