@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 96,
-    "with_cover_art": 93,
-    "with_action_links": 96,
+    "release_groups": 97,
+    "with_cover_art": 94,
+    "with_action_links": 97,
     "future_releases": 0,
     "types": {
-      "Album": 31,
+      "Album": 32,
       "EP": 2,
       "Single": 63
     },
     "services": {
-      "spotify": 95,
-      "apple_music": 93,
-      "tidal": 91,
-      "deezer": 90,
-      "qobuz": 77,
+      "spotify": 96,
+      "apple_music": 94,
+      "tidal": 92,
+      "deezer": 91,
+      "qobuz": 78,
       "youtube_music": 7,
       "other": 5,
       "amazon": 5,
@@ -20172,6 +20172,233 @@
           "source": "release",
           "source_release_mbid": "e6e8468f-0aa5-45de-897b-9bdfac6d116b",
           "url": "https://tidal.com/album/589779644"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "252566fc-f679-4598-8276-8d2e35d6a23d",
+      "title": "Nov. 22, 2026 Wedding",
+      "artist_credit": "Beri Glauber & Chaim Brown",
+      "credited_artists": [
+        {
+          "mbid": "a05ce16d-f6b4-4b6f-b658-b9a14c99206e",
+          "name": "Beri Glauber",
+          "position": 0,
+          "credit_name": "Beri Glauber",
+          "join_phrase": " & "
+        },
+        {
+          "mbid": "15979275-cf95-466e-872b-64fe1009fe70",
+          "name": "Chaim Brown",
+          "position": 1,
+          "credit_name": "Chaim Brown",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "a05ce16d-f6b4-4b6f-b658-b9a14c99206e",
+          "name": "Beri Glauber"
+        },
+        {
+          "mbid": "15979275-cf95-466e-872b-64fe1009fe70",
+          "name": "Chaim Brown"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [
+        "Live"
+      ],
+      "first_release_date": "2026-12-23",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "release_count": 1,
+      "release_mbids": [
+        "f6180b3d-5100-482e-b747-c3f372c6f527"
+      ],
+      "cover_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+      "cover_art": {
+        "release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+        "image_id": 47055746318,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/f6180b3d-5100-482e-b747-c3f372c6f527/47055746318",
+        "thumbnails": {
+          "250": "/covers/f6180b3d-5100-482e-b747-c3f372c6f527--47055746318.webp",
+          "500": "/covers/f6180b3d-5100-482e-b747-c3f372c6f527--47055746318.webp",
+          "1200": "/covers/f6180b3d-5100-482e-b747-c3f372c6f527--47055746318.webp"
+        },
+        "cached": "/covers/f6180b3d-5100-482e-b747-c3f372c6f527--47055746318.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/252566fc-f679-4598-8276-8d2e35d6a23d",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://music.apple.com/us/album/6850099271"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://music.apple.com/us/album/6850099271"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://open.spotify.com/album/6E64Ww8GenSU3S1SqVaZfb"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://tidal.com/album/589608949"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://www.deezer.com/album/1174593352"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://www.qobuz.com/us-en/album/nov-22-2026-wedding-beri-glauber-amp-chaim-brown/zrw41rss81umn"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://www.qobuz.com/us-en/album/nov-22-2026-wedding-beri-glauber-amp-chaim-brown/zrw41rss81umn"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/6E64Ww8GenSU3S1SqVaZfb"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6850099271"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1174593352"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/589608949"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/nov-22-2026-wedding-beri-glauber-amp-chaim-brown/zrw41rss81umn"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://open.spotify.com/album/6E64Ww8GenSU3S1SqVaZfb"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://music.apple.com/us/album/6850099271"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://www.deezer.com/album/1174593352"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://tidal.com/album/589608949"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
+          "url": "https://www.qobuz.com/us-en/album/nov-22-2026-wedding-beri-glauber-amp-chaim-brown/zrw41rss81umn"
         }
       ],
       "references": [],
