@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 12,
   "stats": {
-    "release_groups": 97,
-    "with_cover_art": 94,
-    "with_action_links": 97,
+    "release_groups": 99,
+    "with_cover_art": 96,
+    "with_action_links": 99,
     "future_releases": 0,
     "types": {
-      "Album": 32,
+      "Album": 33,
       "EP": 2,
-      "Single": 63
+      "Single": 64
     },
     "services": {
-      "spotify": 96,
-      "apple_music": 94,
-      "tidal": 92,
-      "deezer": 91,
-      "qobuz": 78,
+      "spotify": 98,
+      "apple_music": 96,
+      "tidal": 94,
+      "deezer": 93,
+      "qobuz": 80,
       "youtube_music": 7,
       "other": 5,
       "amazon": 5,
@@ -16229,7 +16229,7 @@
       "credited_artists": [
         {
           "mbid": "e8990aaa-5ce7-4099-a966-3c47dc6c6be6",
-          "name": "Shulem Lemmer",
+          "name": "Shulem",
           "position": 0,
           "credit_name": "Shulem",
           "join_phrase": ""
@@ -16238,7 +16238,7 @@
       "collection_artists": [
         {
           "mbid": "e8990aaa-5ce7-4099-a966-3c47dc6c6be6",
-          "name": "Shulem Lemmer"
+          "name": "Shulem"
         }
       ],
       "primary_type": "Single",
@@ -20399,6 +20399,438 @@
           "source": "release",
           "source_release_mbid": "f6180b3d-5100-482e-b747-c3f372c6f527",
           "url": "https://www.qobuz.com/us-en/album/nov-22-2026-wedding-beri-glauber-amp-chaim-brown/zrw41rss81umn"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "39ee8f3e-422d-4cae-a80f-24470d601963",
+      "title": "Vayishlach Mishmar",
+      "artist_credit": "Mevs Mishmar Unplugged",
+      "credited_artists": [
+        {
+          "mbid": "6b7c35c8-763f-461d-b8f3-076df30a1d85",
+          "name": "Mevs Mishmar Unplugged",
+          "position": 0,
+          "credit_name": "Mevs Mishmar Unplugged",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "6b7c35c8-763f-461d-b8f3-076df30a1d85",
+          "name": "Mevs Mishmar Unplugged"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [
+        "Live"
+      ],
+      "first_release_date": "2026-12-23",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "release_count": 1,
+      "release_mbids": [
+        "82e76201-4c0c-4402-9eaa-32c81d412478"
+      ],
+      "cover_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+      "cover_art": {
+        "release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+        "image_id": 47062385516,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/82e76201-4c0c-4402-9eaa-32c81d412478/47062385516",
+        "thumbnails": {
+          "250": "/covers/82e76201-4c0c-4402-9eaa-32c81d412478--47062385516.webp",
+          "500": "/covers/82e76201-4c0c-4402-9eaa-32c81d412478--47062385516.webp",
+          "1200": "/covers/82e76201-4c0c-4402-9eaa-32c81d412478--47062385516.webp"
+        },
+        "cached": "/covers/82e76201-4c0c-4402-9eaa-32c81d412478--47062385516.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/39ee8f3e-422d-4cae-a80f-24470d601963",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://music.apple.com/us/album/6851308008"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://music.apple.com/us/album/6851308008"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://open.spotify.com/album/42HJm2mQc6LLPf6HT6rsLw"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://tidal.com/album/590229204"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://www.deezer.com/album/1176578491"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://www.qobuz.com/us-en/album/vayishlach-mishmar-mevs-mishmar-unplugged/muv66re5mjnjn"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://www.qobuz.com/us-en/album/vayishlach-mishmar-mevs-mishmar-unplugged/muv66re5mjnjn"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/42HJm2mQc6LLPf6HT6rsLw"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6851308008"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1176578491"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/590229204"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/vayishlach-mishmar-mevs-mishmar-unplugged/muv66re5mjnjn"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://open.spotify.com/album/42HJm2mQc6LLPf6HT6rsLw"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://music.apple.com/us/album/6851308008"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://www.deezer.com/album/1176578491"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://tidal.com/album/590229204"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "82e76201-4c0c-4402-9eaa-32c81d412478",
+          "url": "https://www.qobuz.com/us-en/album/vayishlach-mishmar-mevs-mishmar-unplugged/muv66re5mjnjn"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "c47aaf8f-0cc5-4a46-a5de-84c205bb5fcd",
+      "title": "לגלגל את זה הלאה",
+      "artist_credit": "שולי רנד",
+      "credited_artists": [
+        {
+          "mbid": "f14c3d52-879d-4509-a0d9-42bb4fdd5320",
+          "name": "שולי רנד",
+          "position": 0,
+          "credit_name": "שולי רנד",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "f14c3d52-879d-4509-a0d9-42bb4fdd5320",
+          "name": "שולי רנד"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [
+        "Live"
+      ],
+      "first_release_date": "2026-12-23",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "release_count": 1,
+      "release_mbids": [
+        "408a1dd5-b9cc-4263-9c73-d0a79c77152c"
+      ],
+      "cover_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+      "cover_art": {
+        "release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+        "image_id": 47063633814,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/408a1dd5-b9cc-4263-9c73-d0a79c77152c/47063633814",
+        "thumbnails": {
+          "250": "/covers/408a1dd5-b9cc-4263-9c73-d0a79c77152c--47063633814.webp",
+          "500": "/covers/408a1dd5-b9cc-4263-9c73-d0a79c77152c--47063633814.webp",
+          "1200": "/covers/408a1dd5-b9cc-4263-9c73-d0a79c77152c--47063633814.webp"
+        },
+        "cached": "/covers/408a1dd5-b9cc-4263-9c73-d0a79c77152c--47063633814.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/c47aaf8f-0cc5-4a46-a5de-84c205bb5fcd",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://music.apple.com/us/album/6848393623"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://music.apple.com/us/album/6848393623"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://open.spotify.com/album/4Bf7mIWX6UxlTLySsZZDuF"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://tidal.com/album/588517513"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://www.deezer.com/album/1171698842"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://www.qobuz.com/us-en/album/-/atwbtja878if1"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://www.qobuz.com/us-en/album/-/atwbtja878if1"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/4Bf7mIWX6UxlTLySsZZDuF"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6848393623"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1171698842"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/588517513"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-/atwbtja878if1"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://open.spotify.com/album/4Bf7mIWX6UxlTLySsZZDuF"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://music.apple.com/us/album/6848393623"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://www.deezer.com/album/1171698842"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://tidal.com/album/588517513"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "408a1dd5-b9cc-4263-9c73-d0a79c77152c",
+          "url": "https://www.qobuz.com/us-en/album/-/atwbtja878if1"
         }
       ],
       "references": [],

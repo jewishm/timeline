@@ -2,20 +2,20 @@
   "year": 2025,
   "month": 3,
   "stats": {
-    "release_groups": 151,
-    "with_cover_art": 151,
-    "with_action_links": 151,
+    "release_groups": 152,
+    "with_cover_art": 152,
+    "with_action_links": 152,
     "future_releases": 0,
     "types": {
-      "Album": 35,
+      "Album": 36,
       "EP": 10,
       "Single": 106
     },
     "services": {
-      "spotify": 146,
+      "spotify": 147,
       "deezer": 143,
       "tidal": 142,
-      "apple_music": 138,
+      "apple_music": 139,
       "youtube": 8,
       "24six": 6,
       "qobuz": 4,
@@ -19667,6 +19667,119 @@
           "source": "release",
           "source_release_mbid": "cef23b79-4dca-4c4a-93fe-e40fbcb13b5b",
           "url": "https://tidal.com/album/425098977"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "f89ea110-b01c-439f-8701-b3c51d99dff3",
+      "title": "Vayakhel Mishmar",
+      "artist_credit": "Mevs Mishmar Unplugged",
+      "credited_artists": [
+        {
+          "mbid": "6b7c35c8-763f-461d-b8f3-076df30a1d85",
+          "name": "Mevs Mishmar Unplugged",
+          "position": 0,
+          "credit_name": "Mevs Mishmar Unplugged",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "6b7c35c8-763f-461d-b8f3-076df30a1d85",
+          "name": "Mevs Mishmar Unplugged"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [
+        "Live"
+      ],
+      "first_release_date": "2025-03-23",
+      "date_precision": "day",
+      "year": 2025,
+      "month": 3,
+      "day": 23,
+      "release_count": 1,
+      "release_mbids": [
+        "4462d7eb-be19-4a4e-a124-3a453fe60aac"
+      ],
+      "cover_release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+      "cover_art": {
+        "release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+        "image_id": 41650614387,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/4462d7eb-be19-4a4e-a124-3a453fe60aac/41650614387",
+        "thumbnails": {
+          "250": "/covers/4462d7eb-be19-4a4e-a124-3a453fe60aac--41650614387.webp",
+          "500": "/covers/4462d7eb-be19-4a4e-a124-3a453fe60aac--41650614387.webp",
+          "1200": "/covers/4462d7eb-be19-4a4e-a124-3a453fe60aac--41650614387.webp"
+        },
+        "cached": "/covers/4462d7eb-be19-4a4e-a124-3a453fe60aac--41650614387.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/f89ea110-b01c-439f-8701-b3c51d99dff3",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+          "url": "https://music.apple.com/us/album/1804012609"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+          "url": "https://open.spotify.com/album/2MPNbxfztMclBfYbBcqB1f"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/2MPNbxfztMclBfYbBcqB1f"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/1804012609"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+          "url": "https://open.spotify.com/album/2MPNbxfztMclBfYbBcqB1f"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "4462d7eb-be19-4a4e-a124-3a453fe60aac",
+          "url": "https://music.apple.com/us/album/1804012609"
         }
       ],
       "references": [],
