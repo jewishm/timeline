@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 8,
   "stats": {
-    "release_groups": 117,
-    "with_cover_art": 116,
-    "with_action_links": 117,
+    "release_groups": 118,
+    "with_cover_art": 117,
+    "with_action_links": 118,
     "future_releases": 0,
     "types": {
       "Album": 26,
       "EP": 8,
-      "Single": 83
+      "Single": 84
     },
     "services": {
-      "spotify": 115,
-      "tidal": 114,
-      "deezer": 113,
-      "apple_music": 107,
-      "qobuz": 65,
+      "spotify": 116,
+      "tidal": 115,
+      "deezer": 114,
+      "apple_music": 108,
+      "qobuz": 66,
       "youtube_music": 2,
       "amazon": 2,
       "24six": 2,
@@ -2405,6 +2405,231 @@
           "source": "release",
           "source_release_mbid": "52e780dd-fea9-41d9-93c4-fafa67a73dc6",
           "url": "https://www.qobuz.com/us-en/album/-/dkekny3e35kkz"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "c0dd3e55-2611-4343-baac-ec57c10d0e41",
+      "title": "חננו",
+      "artist_credit": "שימי ליפשיץ ומוטי ויזל",
+      "credited_artists": [
+        {
+          "mbid": "56e1a7d1-4699-414e-987c-5607cec4af6d",
+          "name": "שימי ליפשיץ",
+          "position": 0,
+          "credit_name": "שימי ליפשיץ",
+          "join_phrase": " ו"
+        },
+        {
+          "mbid": "768e5ea3-3c83-45b0-9ac9-b3ec92f1b968",
+          "name": "מוטי ויזל",
+          "position": 1,
+          "credit_name": "מוטי ויזל",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "768e5ea3-3c83-45b0-9ac9-b3ec92f1b968",
+          "name": "מוטי ויזל"
+        },
+        {
+          "mbid": "56e1a7d1-4699-414e-987c-5607cec4af6d",
+          "name": "שימי ליפשיץ"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-08-04",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 8,
+      "day": 4,
+      "release_count": 1,
+      "release_mbids": [
+        "cd9c64c8-6d09-461d-aaa1-d0f69cd75498"
+      ],
+      "cover_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+      "cover_art": {
+        "release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+        "image_id": 47082232298,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/cd9c64c8-6d09-461d-aaa1-d0f69cd75498/47082232298",
+        "thumbnails": {
+          "250": "/covers/cd9c64c8-6d09-461d-aaa1-d0f69cd75498--47082232298.webp",
+          "500": "/covers/cd9c64c8-6d09-461d-aaa1-d0f69cd75498--47082232298.webp",
+          "1200": "/covers/cd9c64c8-6d09-461d-aaa1-d0f69cd75498--47082232298.webp"
+        },
+        "cached": "/covers/cd9c64c8-6d09-461d-aaa1-d0f69cd75498--47082232298.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/c0dd3e55-2611-4343-baac-ec57c10d0e41",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://music.apple.com/us/album/6797582591"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://music.apple.com/us/album/6797582591"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://open.spotify.com/album/1GLNARWojlC2rpW1Ok9wuC"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://tidal.com/album/548886041"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://www.deezer.com/album/1045265732"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://www.qobuz.com/us-en/album/-motty-vizel/gdg2ypyhj52m8"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://www.qobuz.com/us-en/album/-motty-vizel/gdg2ypyhj52m8"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/1GLNARWojlC2rpW1Ok9wuC"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6797582591"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1045265732"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/548886041"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/-motty-vizel/gdg2ypyhj52m8"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://open.spotify.com/album/1GLNARWojlC2rpW1Ok9wuC"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://music.apple.com/us/album/6797582591"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://www.deezer.com/album/1045265732"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://tidal.com/album/548886041"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "cd9c64c8-6d09-461d-aaa1-d0f69cd75498",
+          "url": "https://www.qobuz.com/us-en/album/-motty-vizel/gdg2ypyhj52m8"
         }
       ],
       "references": [],

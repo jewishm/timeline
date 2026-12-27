@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 11,
   "stats": {
-    "release_groups": 90,
-    "with_cover_art": 89,
-    "with_action_links": 90,
+    "release_groups": 91,
+    "with_cover_art": 90,
+    "with_action_links": 91,
     "future_releases": 0,
     "types": {
       "Album": 20,
       "EP": 7,
-      "Single": 63
+      "Single": 64
     },
     "services": {
-      "spotify": 86,
-      "deezer": 84,
-      "tidal": 83,
-      "apple_music": 81,
-      "qobuz": 48,
+      "spotify": 87,
+      "deezer": 85,
+      "tidal": 84,
+      "apple_music": 82,
+      "qobuz": 49,
       "24six": 6,
       "youtube_music": 4,
       "amazon": 2,
@@ -14959,6 +14959,220 @@
           "source": "release",
           "source_release_mbid": "75460062-decf-45c8-a494-b876d0779101",
           "url": "https://www.qobuz.com/us-en/album/shine-yoni-z/l6ugq5d6ad2dq"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "bc7318e0-08a4-4922-be42-ed39e8deaf97",
+      "title": "Our Flame",
+      "artist_credit": "Zev Meth",
+      "credited_artists": [
+        {
+          "mbid": "7d4f52e6-4b59-402d-bb37-0eca14c773b1",
+          "name": "Zev Meth",
+          "position": 0,
+          "credit_name": "Zev Meth",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "7d4f52e6-4b59-402d-bb37-0eca14c773b1",
+          "name": "Zev Meth"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-11-28",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 11,
+      "day": 28,
+      "release_count": 1,
+      "release_mbids": [
+        "08f52029-b325-409e-9f5d-ebd342bbd82a"
+      ],
+      "cover_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+      "cover_art": {
+        "release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+        "image_id": 47080768668,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/08f52029-b325-409e-9f5d-ebd342bbd82a/47080768668",
+        "thumbnails": {
+          "250": "/covers/08f52029-b325-409e-9f5d-ebd342bbd82a--47080768668.webp",
+          "500": "/covers/08f52029-b325-409e-9f5d-ebd342bbd82a--47080768668.webp",
+          "1200": "/covers/08f52029-b325-409e-9f5d-ebd342bbd82a--47080768668.webp"
+        },
+        "cached": "/covers/08f52029-b325-409e-9f5d-ebd342bbd82a--47080768668.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/bc7318e0-08a4-4922-be42-ed39e8deaf97",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://music.apple.com/us/album/6840733369"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://music.apple.com/us/album/6840733369"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://open.spotify.com/album/6cde8JQb1VFcebWYGCGO5K"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://tidal.com/album/583321124"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://www.deezer.com/album/1158415971"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://www.qobuz.com/us-en/album/our-flame-zev-meth/dt70d4s0lj3c2"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://www.qobuz.com/us-en/album/our-flame-zev-meth/dt70d4s0lj3c2"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/6cde8JQb1VFcebWYGCGO5K"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6840733369"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1158415971"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/583321124"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/our-flame-zev-meth/dt70d4s0lj3c2"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://open.spotify.com/album/6cde8JQb1VFcebWYGCGO5K"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://music.apple.com/us/album/6840733369"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://www.deezer.com/album/1158415971"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://tidal.com/album/583321124"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "08f52029-b325-409e-9f5d-ebd342bbd82a",
+          "url": "https://www.qobuz.com/us-en/album/our-flame-zev-meth/dt70d4s0lj3c2"
         }
       ],
       "references": [],

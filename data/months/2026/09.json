@@ -2,21 +2,21 @@
   "year": 2026,
   "month": 9,
   "stats": {
-    "release_groups": 120,
-    "with_cover_art": 120,
-    "with_action_links": 119,
+    "release_groups": 121,
+    "with_cover_art": 121,
+    "with_action_links": 120,
     "future_releases": 0,
     "types": {
       "Album": 31,
       "EP": 10,
-      "Single": 79
+      "Single": 80
     },
     "services": {
-      "spotify": 115,
-      "tidal": 113,
-      "apple_music": 103,
-      "deezer": 85,
-      "qobuz": 42,
+      "spotify": 116,
+      "tidal": 114,
+      "apple_music": 104,
+      "deezer": 86,
+      "qobuz": 43,
       "24six": 9,
       "mostly_music": 1,
       "youtube": 1,
@@ -8177,6 +8177,220 @@
           "source": "release",
           "source_release_mbid": "11984906-05c6-4300-b11d-0ec806faf094",
           "url": "https://tidal.com/album/559418900"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "27a5d755-0d9e-4fa7-8ed0-eac43e227f97",
+      "title": "Shofar!",
+      "artist_credit": "Oneg Voices",
+      "credited_artists": [
+        {
+          "mbid": "4fd97aca-186d-412c-a037-df0790cf7c73",
+          "name": "Oneg Voices",
+          "position": 0,
+          "credit_name": "Oneg Voices",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "4fd97aca-186d-412c-a037-df0790cf7c73",
+          "name": "Oneg Voices"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2026-09-09",
+      "date_precision": "day",
+      "year": 2026,
+      "month": 9,
+      "day": 9,
+      "release_count": 1,
+      "release_mbids": [
+        "d2b76d41-4399-4fb7-bcd9-aa377347ce91"
+      ],
+      "cover_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+      "cover_art": {
+        "release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+        "image_id": 47081055684,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/d2b76d41-4399-4fb7-bcd9-aa377347ce91/47081055684",
+        "thumbnails": {
+          "250": "/covers/d2b76d41-4399-4fb7-bcd9-aa377347ce91--47081055684.webp",
+          "500": "/covers/d2b76d41-4399-4fb7-bcd9-aa377347ce91--47081055684.webp",
+          "1200": "/covers/d2b76d41-4399-4fb7-bcd9-aa377347ce91--47081055684.webp"
+        },
+        "cached": "/covers/d2b76d41-4399-4fb7-bcd9-aa377347ce91--47081055684.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/27a5d755-0d9e-4fa7-8ed0-eac43e227f97",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://music.apple.com/us/album/6810090026"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://music.apple.com/us/album/6810090026"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://open.spotify.com/album/784xVKMAol8S0zGgsCvy8A"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://tidal.com/album/559618188"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://www.deezer.com/album/1074407872"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://www.qobuz.com/us-en/album/shofar-oneg-voices/hsyw9o49jmt9w"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://www.qobuz.com/us-en/album/shofar-oneg-voices/hsyw9o49jmt9w"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/784xVKMAol8S0zGgsCvy8A"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/6810090026"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1074407872"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/559618188"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/shofar-oneg-voices/hsyw9o49jmt9w"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://open.spotify.com/album/784xVKMAol8S0zGgsCvy8A"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://music.apple.com/us/album/6810090026"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://www.deezer.com/album/1074407872"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://tidal.com/album/559618188"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "d2b76d41-4399-4fb7-bcd9-aa377347ce91",
+          "url": "https://www.qobuz.com/us-en/album/shofar-oneg-voices/hsyw9o49jmt9w"
         }
       ],
       "references": [],

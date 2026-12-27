@@ -13,11 +13,11 @@
     "services": {
       "spotify": 13,
       "apple_music": 12,
-      "deezer": 4,
-      "tidal": 4,
+      "deezer": 5,
+      "tidal": 5,
       "amazon": 2,
       "youtube": 2,
-      "qobuz": 1
+      "qobuz": 2
     }
   },
   "releases": [
@@ -1364,24 +1364,25 @@
       "year": 2017,
       "month": 11,
       "day": 27,
-      "release_count": 1,
+      "release_count": 2,
       "release_mbids": [
-        "768b552d-3054-47bc-8dc3-4fa1924997c1"
+        "768b552d-3054-47bc-8dc3-4fa1924997c1",
+        "f700e13b-cee6-483a-9a95-5f5f45d4a8d4"
       ],
-      "cover_release_mbid": "768b552d-3054-47bc-8dc3-4fa1924997c1",
+      "cover_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
       "cover_art": {
-        "release_mbid": "768b552d-3054-47bc-8dc3-4fa1924997c1",
-        "image_id": 39373177841,
+        "release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+        "image_id": 47021514834,
         "mime_type": "image/jpeg",
         "ordering": 1,
         "source": "front_art_fallback",
-        "original": "https://coverartarchive.org/release/768b552d-3054-47bc-8dc3-4fa1924997c1/39373177841",
+        "original": "https://coverartarchive.org/release/f700e13b-cee6-483a-9a95-5f5f45d4a8d4/47021514834",
         "thumbnails": {
-          "250": "/covers/768b552d-3054-47bc-8dc3-4fa1924997c1--39373177841.webp",
-          "500": "/covers/768b552d-3054-47bc-8dc3-4fa1924997c1--39373177841.webp",
-          "1200": "/covers/768b552d-3054-47bc-8dc3-4fa1924997c1--39373177841.webp"
+          "250": "/covers/f700e13b-cee6-483a-9a95-5f5f45d4a8d4--47021514834.webp",
+          "500": "/covers/f700e13b-cee6-483a-9a95-5f5f45d4a8d4--47021514834.webp",
+          "1200": "/covers/f700e13b-cee6-483a-9a95-5f5f45d4a8d4--47021514834.webp"
         },
-        "cached": "/covers/768b552d-3054-47bc-8dc3-4fa1924997c1--39373177841.webp"
+        "cached": "/covers/f700e13b-cee6-483a-9a95-5f5f45d4a8d4--47021514834.webp"
       },
       "musicbrainz_url": "https://musicbrainz.org/release-group/70091285-6399-41a6-ab40-ab5ed6178766",
       "links": [
@@ -1397,6 +1398,39 @@
           "url": "https://music.apple.com/gb/album/1318061018"
         },
         {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://music.apple.com/us/album/6848965305"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://music.apple.com/us/album/6848965305"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://open.spotify.com/album/3z5HEQT4bhhDQOrrlgZ6ha"
+        },
+        {
           "site_key": "spotify",
           "site_label": "Spotify",
           "domain": "open.spotify.com",
@@ -1406,18 +1440,77 @@
           "source": "release",
           "source_release_mbid": "768b552d-3054-47bc-8dc3-4fa1924997c1",
           "url": "https://open.spotify.com/album/5v0sXfGUiHsSSOr8IGyOQL"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://tidal.com/album/588882243"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://www.deezer.com/album/1172647202"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://www.qobuz.com/us-en/album/yaaleh-tzvi-silberstein/qnl63gmpjoms5"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://www.qobuz.com/us-en/album/yaaleh-tzvi-silberstein/qnl63gmpjoms5"
         }
       ],
       "preferred_links": {
         "spotify": {
           "label": "Spotify",
           "kind": "listen",
-          "url": "https://open.spotify.com/album/5v0sXfGUiHsSSOr8IGyOQL"
+          "url": "https://open.spotify.com/album/3z5HEQT4bhhDQOrrlgZ6ha"
         },
         "apple_music": {
           "label": "Apple Music",
           "kind": "listen",
           "url": "https://music.apple.com/gb/album/1318061018"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/1172647202"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/588882243"
+        },
+        "qobuz": {
+          "label": "Qobuz",
+          "kind": "listen",
+          "url": "https://www.qobuz.com/us-en/album/yaaleh-tzvi-silberstein/qnl63gmpjoms5"
         }
       },
       "actions": [
@@ -1429,8 +1522,8 @@
           "action": true,
           "action_kind": "listen",
           "source": "release",
-          "source_release_mbid": "768b552d-3054-47bc-8dc3-4fa1924997c1",
-          "url": "https://open.spotify.com/album/5v0sXfGUiHsSSOr8IGyOQL"
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://open.spotify.com/album/3z5HEQT4bhhDQOrrlgZ6ha"
         },
         {
           "site_key": "apple_music",
@@ -1442,6 +1535,39 @@
           "source": "release",
           "source_release_mbid": "768b552d-3054-47bc-8dc3-4fa1924997c1",
           "url": "https://music.apple.com/gb/album/1318061018"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://www.deezer.com/album/1172647202"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://tidal.com/album/588882243"
+        },
+        {
+          "site_key": "qobuz",
+          "site_label": "Qobuz",
+          "domain": "qobuz.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "f700e13b-cee6-483a-9a95-5f5f45d4a8d4",
+          "url": "https://www.qobuz.com/us-en/album/yaaleh-tzvi-silberstein/qnl63gmpjoms5"
         }
       ],
       "references": [],
