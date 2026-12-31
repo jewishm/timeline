@@ -2,20 +2,20 @@
   "year": 2026,
   "month": 1,
   "stats": {
-    "release_groups": 94,
-    "with_cover_art": 93,
-    "with_action_links": 94,
+    "release_groups": 93,
+    "with_cover_art": 92,
+    "with_action_links": 93,
     "future_releases": 0,
     "types": {
       "Album": 29,
       "EP": 6,
-      "Single": 59
+      "Single": 58
     },
     "services": {
-      "spotify": 92,
-      "apple_music": 91,
-      "deezer": 91,
+      "spotify": 91,
       "tidal": 91,
+      "apple_music": 90,
+      "deezer": 90,
       "qobuz": 10,
       "mostly_music": 1
     }
@@ -14061,155 +14061,6 @@
           "source": "release",
           "source_release_mbid": "b8765050-9e52-4c84-98ec-582eac05e4e0",
           "url": "https://www.qobuz.com/us-en/album/dec-30-25-wedding-shaya-lebron/ler16chpob4h6"
-        }
-      ],
-      "references": [],
-      "has_action_links": true,
-      "has_cover_art": true,
-      "is_future": false
-    },
-    {
-      "release_group_mbid": "8ba0ca33-a3a5-45be-ac37-b8c52d913514",
-      "title": "ותהי שמחה",
-      "artist_credit": "אבי לרנר",
-      "credited_artists": [
-        {
-          "mbid": "73b607f9-9402-4e58-8f9d-125344af25e9",
-          "name": "אבי לרנר",
-          "position": 0,
-          "credit_name": "אבי לרנר",
-          "join_phrase": ""
-        }
-      ],
-      "collection_artists": [
-        {
-          "mbid": "73b607f9-9402-4e58-8f9d-125344af25e9",
-          "name": "אבי לרנר"
-        }
-      ],
-      "primary_type": "Single",
-      "secondary_types": [],
-      "first_release_date": "2026-01-27",
-      "date_precision": "day",
-      "year": 2026,
-      "month": 1,
-      "day": 27,
-      "release_count": 1,
-      "release_mbids": [
-        "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c"
-      ],
-      "cover_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-      "cover_art": {
-        "release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-        "image_id": 44202273893,
-        "mime_type": "image/jpeg",
-        "ordering": 1,
-        "source": "front_art_fallback",
-        "original": "https://coverartarchive.org/release/2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c/44202273893",
-        "thumbnails": {
-          "250": "/covers/2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c--44202273893.webp",
-          "500": "/covers/2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c--44202273893.webp",
-          "1200": "/covers/2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c--44202273893.webp"
-        },
-        "cached": "/covers/2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c--44202273893.webp"
-      },
-      "musicbrainz_url": "https://musicbrainz.org/release-group/8ba0ca33-a3a5-45be-ac37-b8c52d913514",
-      "links": [
-        {
-          "site_key": "apple_music",
-          "site_label": "Apple Music",
-          "domain": "music.apple.com",
-          "relationship": "purchase for download",
-          "action": true,
-          "action_kind": "buy",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://music.apple.com/us/album/1872467804"
-        },
-        {
-          "site_key": "apple_music",
-          "site_label": "Apple Music",
-          "domain": "music.apple.com",
-          "relationship": "streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://music.apple.com/us/album/1872467804"
-        },
-        {
-          "site_key": "spotify",
-          "site_label": "Spotify",
-          "domain": "open.spotify.com",
-          "relationship": "free streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://open.spotify.com/album/1dGNRp7v6uFteEcDGkAcPV"
-        },
-        {
-          "site_key": "deezer",
-          "site_label": "Deezer",
-          "domain": "deezer.com",
-          "relationship": "free streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://www.deezer.com/album/906249112"
-        }
-      ],
-      "preferred_links": {
-        "spotify": {
-          "label": "Spotify",
-          "kind": "listen",
-          "url": "https://open.spotify.com/album/1dGNRp7v6uFteEcDGkAcPV"
-        },
-        "apple_music": {
-          "label": "Apple Music",
-          "kind": "listen",
-          "url": "https://music.apple.com/us/album/1872467804"
-        },
-        "deezer": {
-          "label": "Deezer",
-          "kind": "listen",
-          "url": "https://www.deezer.com/album/906249112"
-        }
-      },
-      "actions": [
-        {
-          "site_key": "spotify",
-          "site_label": "Spotify",
-          "domain": "open.spotify.com",
-          "relationship": "free streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://open.spotify.com/album/1dGNRp7v6uFteEcDGkAcPV"
-        },
-        {
-          "site_key": "apple_music",
-          "site_label": "Apple Music",
-          "domain": "music.apple.com",
-          "relationship": "streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://music.apple.com/us/album/1872467804"
-        },
-        {
-          "site_key": "deezer",
-          "site_label": "Deezer",
-          "domain": "deezer.com",
-          "relationship": "free streaming",
-          "action": true,
-          "action_kind": "listen",
-          "source": "release",
-          "source_release_mbid": "2d63f340-c1bb-4ce4-a3c3-c733ceb3c48c",
-          "url": "https://www.deezer.com/album/906249112"
         }
       ],
       "references": [],
