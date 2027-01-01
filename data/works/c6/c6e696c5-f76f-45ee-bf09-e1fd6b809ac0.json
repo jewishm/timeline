@@ -16,9 +16,10 @@
       "musicbrainz_url": "https://musicbrainz.org/artist/9be7f096-97ec-4615-8957-8d40b5dcbc41"
     }
   ],
-  "recording_count": 9,
-  "artist_count": 5,
+  "recording_count": 10,
+  "artist_count": 6,
   "artists": [
+    "Aressi Pro",
     "Kinderlach",
     "Mordechai Ben David",
     "Six13",
@@ -428,6 +429,61 @@
       ],
       "recording_musicbrainz_url": "https://musicbrainz.org/recording/b913c3fa-d3b0-475b-8f4f-79ee952ed185",
       "release_group_musicbrainz_url": "https://musicbrainz.org/release-group/12790847-367b-4669-a9e6-90036d131283"
+    },
+    {
+      "recording_mbid": "4df8c204-0047-4f8a-a00a-dd75ba47710a",
+      "title": "Rachem",
+      "artist_credit": "Aressi Pro",
+      "artist_mbids": [
+        "7833807c-c1aa-4cdb-b6a9-7dc28c121a0c"
+      ],
+      "release_group_mbid": "bab0694e-1371-473b-83f5-60806d31bd6c",
+      "release_title": "Key Notes",
+      "primary_type": "Album",
+      "secondary_types": [
+        "Compilation"
+      ],
+      "year": 2020,
+      "month": 5,
+      "day": 26,
+      "date_precision": "day",
+      "cover": "/covers/6bca2624-f08d-41f0-a55f-5aa9f893cb11--37766807322.webp",
+      "actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/album/7nXvZWR31V6mjvCTbTo9ve"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/gb/album/1518854956"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/album/155422232"
+        }
+      ],
+      "recording_musicbrainz_url": "https://musicbrainz.org/recording/4df8c204-0047-4f8a-a00a-dd75ba47710a",
+      "release_group_musicbrainz_url": "https://musicbrainz.org/release-group/bab0694e-1371-473b-83f5-60806d31bd6c",
+      "recording_actions": [
+        {
+          "site_label": "Spotify",
+          "action_kind": "listen",
+          "url": "https://open.spotify.com/track/6dTcq8gi3DCjDJAIQlFjpe"
+        },
+        {
+          "site_label": "Apple Music",
+          "action_kind": "listen",
+          "url": "https://music.apple.com/gb/song/1518855176"
+        },
+        {
+          "site_label": "Deezer",
+          "action_kind": "listen",
+          "url": "https://www.deezer.com/track/995553522"
+        }
+      ]
     }
   ]
 }

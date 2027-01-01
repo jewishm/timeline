@@ -2,19 +2,19 @@
   "year": 2020,
   "month": 5,
   "stats": {
-    "release_groups": 58,
-    "with_cover_art": 57,
-    "with_action_links": 58,
+    "release_groups": 59,
+    "with_cover_art": 58,
+    "with_action_links": 59,
     "future_releases": 0,
     "types": {
-      "Album": 10,
+      "Album": 11,
       "EP": 2,
       "Single": 46
     },
     "services": {
-      "spotify": 57,
-      "apple_music": 55,
-      "deezer": 28,
+      "spotify": 58,
+      "apple_music": 56,
+      "deezer": 29,
       "tidal": 18,
       "youtube": 4,
       "amazon": 3,
@@ -7097,6 +7097,146 @@
           "source": "release",
           "source_release_mbid": "75fca912-f858-426f-979c-e778adecd56b",
           "url": "https://www.youtube.com/playlist?list=OLAK5uy_l8QVZMpHYM1TQCzTmkRddYAD_f4djJS44"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "bab0694e-1371-473b-83f5-60806d31bd6c",
+      "title": "Key Notes",
+      "artist_credit": "Aressi Pro",
+      "credited_artists": [
+        {
+          "mbid": "7833807c-c1aa-4cdb-b6a9-7dc28c121a0c",
+          "name": "Aressi Pro",
+          "position": 0,
+          "credit_name": "Aressi Pro",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "7833807c-c1aa-4cdb-b6a9-7dc28c121a0c",
+          "name": "Aressi Pro"
+        }
+      ],
+      "primary_type": "Album",
+      "secondary_types": [
+        "Compilation"
+      ],
+      "first_release_date": "2020-05-26",
+      "date_precision": "day",
+      "year": 2020,
+      "month": 5,
+      "day": 26,
+      "release_count": 1,
+      "release_mbids": [
+        "6bca2624-f08d-41f0-a55f-5aa9f893cb11"
+      ],
+      "cover_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+      "cover_art": {
+        "release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+        "image_id": 37766807322,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/6bca2624-f08d-41f0-a55f-5aa9f893cb11/37766807322",
+        "thumbnails": {
+          "250": "/covers/6bca2624-f08d-41f0-a55f-5aa9f893cb11--37766807322.webp",
+          "500": "/covers/6bca2624-f08d-41f0-a55f-5aa9f893cb11--37766807322.webp",
+          "1200": "/covers/6bca2624-f08d-41f0-a55f-5aa9f893cb11--37766807322.webp"
+        },
+        "cached": "/covers/6bca2624-f08d-41f0-a55f-5aa9f893cb11--37766807322.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/bab0694e-1371-473b-83f5-60806d31bd6c",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://music.apple.com/gb/album/1518854956"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://open.spotify.com/album/7nXvZWR31V6mjvCTbTo9ve"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://www.deezer.com/album/155422232"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/7nXvZWR31V6mjvCTbTo9ve"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/gb/album/1518854956"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/155422232"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://open.spotify.com/album/7nXvZWR31V6mjvCTbTo9ve"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://music.apple.com/gb/album/1518854956"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "6bca2624-f08d-41f0-a55f-5aa9f893cb11",
+          "url": "https://www.deezer.com/album/155422232"
         }
       ],
       "references": [],

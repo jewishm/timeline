@@ -2,19 +2,19 @@
   "year": 2022,
   "month": 10,
   "stats": {
-    "release_groups": 42,
-    "with_cover_art": 42,
-    "with_action_links": 42,
+    "release_groups": 43,
+    "with_cover_art": 43,
+    "with_action_links": 43,
     "future_releases": 0,
     "types": {
       "Album": 9,
-      "Single": 33
+      "Single": 34
     },
     "services": {
-      "spotify": 42,
-      "apple_music": 42,
-      "deezer": 26,
-      "tidal": 22,
+      "spotify": 43,
+      "apple_music": 43,
+      "deezer": 27,
+      "tidal": 23,
       "qobuz": 1
     }
   },
@@ -1287,6 +1287,182 @@
           "source": "release",
           "source_release_mbid": "37482218-5803-4ace-b2b8-7ac9a4b0432f",
           "url": "https://tidal.com/album/225064954"
+        }
+      ],
+      "references": [],
+      "has_action_links": true,
+      "has_cover_art": true,
+      "is_future": false
+    },
+    {
+      "release_group_mbid": "15c66014-9fb6-49e0-aa3c-cb864dee8608",
+      "title": "אשרי האיש",
+      "artist_credit": "אבי לרנר",
+      "credited_artists": [
+        {
+          "mbid": "73b607f9-9402-4e58-8f9d-125344af25e9",
+          "name": "אבי לרנר",
+          "position": 0,
+          "credit_name": "אבי לרנר",
+          "join_phrase": ""
+        }
+      ],
+      "collection_artists": [
+        {
+          "mbid": "73b607f9-9402-4e58-8f9d-125344af25e9",
+          "name": "אבי לרנר"
+        }
+      ],
+      "primary_type": "Single",
+      "secondary_types": [],
+      "first_release_date": "2022-10-03",
+      "date_precision": "day",
+      "year": 2022,
+      "month": 10,
+      "day": 3,
+      "release_count": 1,
+      "release_mbids": [
+        "35fdb396-c770-43cf-91ef-e6e82064e5d5"
+      ],
+      "cover_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+      "cover_art": {
+        "release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+        "image_id": 42220336194,
+        "mime_type": "image/jpeg",
+        "ordering": 1,
+        "source": "front_art_fallback",
+        "original": "https://coverartarchive.org/release/35fdb396-c770-43cf-91ef-e6e82064e5d5/42220336194",
+        "thumbnails": {
+          "250": "/covers/35fdb396-c770-43cf-91ef-e6e82064e5d5--42220336194.webp",
+          "500": "/covers/35fdb396-c770-43cf-91ef-e6e82064e5d5--42220336194.webp",
+          "1200": "/covers/35fdb396-c770-43cf-91ef-e6e82064e5d5--42220336194.webp"
+        },
+        "cached": "/covers/35fdb396-c770-43cf-91ef-e6e82064e5d5--42220336194.webp"
+      },
+      "musicbrainz_url": "https://musicbrainz.org/release-group/15c66014-9fb6-49e0-aa3c-cb864dee8608",
+      "links": [
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "purchase for download",
+          "action": true,
+          "action_kind": "buy",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://music.apple.com/us/album/1648174934"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://music.apple.com/us/album/1648174934"
+        },
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://open.spotify.com/album/5vyBoN5I0EyD4NEHYDqumX"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://tidal.com/album/252047930"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://www.deezer.com/album/362842877"
+        }
+      ],
+      "preferred_links": {
+        "spotify": {
+          "label": "Spotify",
+          "kind": "listen",
+          "url": "https://open.spotify.com/album/5vyBoN5I0EyD4NEHYDqumX"
+        },
+        "apple_music": {
+          "label": "Apple Music",
+          "kind": "listen",
+          "url": "https://music.apple.com/us/album/1648174934"
+        },
+        "deezer": {
+          "label": "Deezer",
+          "kind": "listen",
+          "url": "https://www.deezer.com/album/362842877"
+        },
+        "tidal": {
+          "label": "TIDAL",
+          "kind": "listen",
+          "url": "https://tidal.com/album/252047930"
+        }
+      },
+      "actions": [
+        {
+          "site_key": "spotify",
+          "site_label": "Spotify",
+          "domain": "open.spotify.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://open.spotify.com/album/5vyBoN5I0EyD4NEHYDqumX"
+        },
+        {
+          "site_key": "apple_music",
+          "site_label": "Apple Music",
+          "domain": "music.apple.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://music.apple.com/us/album/1648174934"
+        },
+        {
+          "site_key": "deezer",
+          "site_label": "Deezer",
+          "domain": "deezer.com",
+          "relationship": "free streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://www.deezer.com/album/362842877"
+        },
+        {
+          "site_key": "tidal",
+          "site_label": "TIDAL",
+          "domain": "tidal.com",
+          "relationship": "streaming",
+          "action": true,
+          "action_kind": "listen",
+          "source": "release",
+          "source_release_mbid": "35fdb396-c770-43cf-91ef-e6e82064e5d5",
+          "url": "https://tidal.com/album/252047930"
         }
       ],
       "references": [],
